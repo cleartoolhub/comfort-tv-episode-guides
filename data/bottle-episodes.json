@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "comfort-tv-bottle-episodes",
+  "generatedAt": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "maintainer": "ClearToolHub",
+  "sourceWorkbench": "https://tv.cleartoolhub.com",
+  "recordCount": 38,
+  "records": [
+    {
+      "id": "archer-s06e05",
+      "showTitle": "Archer",
+      "showSlug": "archer",
+      "code": "S06E05",
+      "season": 6,
+      "episodeNumber": 5,
+      "episodeTitle": "Vision Quest",
+      "tvmazeEpisodeId": 58208
+    },
+    {
+      "id": "atlanta-s02e06",
+      "showTitle": "Atlanta",
+      "showSlug": "atlanta",
+      "code": "S02E06",
+      "season": 2,
+      "episodeNumber": 6,
+      "episodeTitle": "Teddy Perkins",
+      "tvmazeEpisodeId": 1384854
+    },
+    {
+      "id": "avatar-the-last-airbender-s03e05",
+      "showTitle": "Avatar: The Last Airbender",
+      "showSlug": "avatar-the-last-airbender",
+      "code": "S03E05",
+      "season": 3,
+      "episodeNumber": 5,
+      "episodeTitle": "Book Three: Fire - Chapter Five: The Beach",
+      "tvmazeEpisodeId": 51760
+    },
+    {
+      "id": "bojack-horseman-s03e04",
+      "showTitle": "BoJack Horseman",
+      "showSlug": "bojack-horseman",
+      "code": "S03E04",
+      "season": 3,
+      "episodeNumber": 4,
+      "episodeTitle": "Fish Out of Water",
+      "tvmazeEpisodeId": 872190
+    },
+    {
+      "id": "bojack-horseman-s05e06",
+      "showTitle": "BoJack Horseman",
+      "showSlug": "bojack-horseman",
+      "code": "S05E06",
+      "season": 5,
+      "episodeNumber": 6,
+      "episodeTitle": "Free Churro",
+      "tvmazeEpisodeId": 1529704
+    },
+    {
+      "id": "brooklyn-nine-nine-s05e14",
+      "showTitle": "Brooklyn Nine-Nine",
+      "showSlug": "brooklyn-nine-nine",
+      "code": "S05E14",
+      "season": 5,
+      "episodeNumber": 14,
+      "episodeTitle": "The Box",
+      "tvmazeEpisodeId": 1422463
+    },
+    {
+      "id": "buffy-the-vampire-slayer-s04e10",
+      "showTitle": "Buffy the Vampire Slayer",
+      "showSlug": "buffy-the-vampire-slayer",
+      "code": "S04E10",
+      "season": 4,
+      "episodeNumber": 10,
+      "episodeTitle": "Hush",
+      "tvmazeEpisodeId": 40098
+    },
+    {
+      "id": "community-s02e08",
+      "showTitle": "Community",
+      "showSlug": "community",
+      "code": "S02E08",
+      "season": 2,
+      "episodeNumber": 8,
+      "episodeTitle": "Cooperative Calligraphy",
+      "tvmazeEpisodeId": 31221
+    },
+    {
+      "id": "community-s03e04",
+      "showTitle": "Community",
+      "showSlug": "community",
+      "code": "S03E04",
+      "season": 3,
+      "episodeNumber": 4,
+      "episodeTitle": "Remedial Chaos Theory",
+      "tvmazeEpisodeId": 31241
+    },
+    {
+      "id": "community-s05e04",
+      "showTitle": "Community",
+      "showSlug": "community",
+      "code": "S05E04",
+      "season": 5,
+      "episodeNumber": 4,
+      "episodeTitle": "Cooperative Polygraphy",
+      "tvmazeEpisodeId": 31276
+    },
+    {
+      "id": "doctor-who-s09e11",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "S09E11",
+      "season": 9,
+      "episodeNumber": 11,
+      "episodeTitle": "Heaven Sent",
+      "tvmazeEpisodeId": 228571
+    },
+    {
+      "id": "family-guy-s08e17",
+      "showTitle": "Family Guy",
+      "showSlug": "family-guy",
+      "code": "S08E17",
+      "season": 8,
+      "episodeNumber": 17,
+      "episodeTitle": "Brian & Stewie",
+      "tvmazeEpisodeId": 5698
+    },
+    {
+      "id": "frasier-s01e24",
+      "showTitle": "Frasier",
+      "showSlug": "frasier",
+      "code": "S01E24",
+      "season": 1,
+      "episodeNumber": 24,
+      "episodeTitle": "My Coffee with Niles",
+      "tvmazeEpisodeId": 49464
+    },
+    {
+      "id": "friends-s03e02",
+      "showTitle": "Friends",
+      "showSlug": "friends",
+      "code": "S03E02",
+      "season": 3,
+      "episodeNumber": 2,
+      "episodeTitle": "The One Where No One's Ready",
+      "tvmazeEpisodeId": 40695
+    },
+    {
+      "id": "futurama-s04e01",
+      "showTitle": "Futurama",
+      "showSlug": "futurama",
+      "code": "S04E01",
+      "season": 4,
+      "episodeNumber": 1,
+      "episodeTitle": "Roswell That Ends Well",
+      "tvmazeEpisodeId": 49332
+    },
+    {
+      "id": "futurama-s05e10",
+      "showTitle": "Futurama",
+      "showSlug": "futurama",
+      "code": "S05E10",
+      "season": 5,
+      "episodeNumber": 10,
+      "episodeTitle": "The Farnsworth Parabox",
+      "tvmazeEpisodeId": 49353
+    },
+    {
+      "id": "house-s01e21",
+      "showTitle": "House",
+      "showSlug": "house",
+      "code": "S01E21",
+      "season": 1,
+      "episodeNumber": 21,
+      "episodeTitle": "Three Stories",
+      "tvmazeEpisodeId": 9051
+    },
+    {
+      "id": "its-always-sunny-in-philadelphia-s07e07",
+      "showTitle": "It's Always Sunny in Philadelphia",
+      "showSlug": "its-always-sunny-in-philadelphia",
+      "code": "S07E07",
+      "season": 7,
+      "episodeNumber": 7,
+      "episodeTitle": "Chardee MacDennis: The Game of Games",
+      "tvmazeEpisodeId": 32607
+    },
+    {
+      "id": "its-always-sunny-in-philadelphia-s07e09",
+      "showTitle": "It's Always Sunny in Philadelphia",
+      "showSlug": "its-always-sunny-in-philadelphia",
+      "code": "S07E09",
+      "season": 7,
+      "episodeNumber": 9,
+      "episodeTitle": "The Gang Gets Trapped",
+      "tvmazeEpisodeId": 32609
+    },
+    {
+      "id": "its-always-sunny-in-philadelphia-s08e09",
+      "showTitle": "It's Always Sunny in Philadelphia",
+      "showSlug": "its-always-sunny-in-philadelphia",
+      "code": "S08E09",
+      "season": 8,
+      "episodeNumber": 9,
+      "episodeTitle": "The Gang Dines Out",
+      "tvmazeEpisodeId": 32622
+    },
+    {
+      "id": "its-always-sunny-in-philadelphia-s11e01",
+      "showTitle": "It's Always Sunny in Philadelphia",
+      "showSlug": "its-always-sunny-in-philadelphia",
+      "code": "S11E01",
+      "season": 11,
+      "episodeNumber": 1,
+      "episodeTitle": "Chardee MacDennis 2: Electric Boogaloo",
+      "tvmazeEpisodeId": 541980
+    },
+    {
+      "id": "just-shoot-me-s04e23",
+      "showTitle": "Just Shoot Me!",
+      "showSlug": "just-shoot-me",
+      "code": "S04E23",
+      "season": 4,
+      "episodeNumber": 23,
+      "episodeTitle": "A&E Biography: Nina Van Horn",
+      "tvmazeEpisodeId": 162773
+    },
+    {
+      "id": "modern-family-s06e16",
+      "showTitle": "Modern Family",
+      "showSlug": "modern-family",
+      "code": "S06E16",
+      "season": 6,
+      "episodeNumber": 16,
+      "episodeTitle": "Connection Lost",
+      "tvmazeEpisodeId": 123081
+    },
+    {
+      "id": "ncis-s14e13",
+      "showTitle": "NCIS",
+      "showSlug": "ncis",
+      "code": "S14E13",
+      "season": 14,
+      "episodeNumber": 13,
+      "episodeTitle": "Keep Going",
+      "tvmazeEpisodeId": 1025751
+    },
+    {
+      "id": "only-murders-in-the-building-s01e07",
+      "showTitle": "Only Murders in the Building",
+      "showSlug": "only-murders-in-the-building",
+      "code": "S01E07",
+      "season": 1,
+      "episodeNumber": 7,
+      "episodeTitle": "The Boy from 6B",
+      "tvmazeEpisodeId": 2159017
+    },
+    {
+      "id": "parks-and-recreation-s07e04",
+      "showTitle": "Parks and Recreation",
+      "showSlug": "parks-and-recreation",
+      "code": "S07E04",
+      "season": 7,
+      "episodeNumber": 4,
+      "episodeTitle": "Leslie and Ron",
+      "tvmazeEpisodeId": 57778
+    },
+    {
+      "id": "seinfeld-s02e11",
+      "showTitle": "Seinfeld",
+      "showSlug": "seinfeld",
+      "code": "S02E11",
+      "season": 2,
+      "episodeNumber": 11,
+      "episodeTitle": "The Chinese Restaurant",
+      "tvmazeEpisodeId": 48082
+    },
+    {
+      "id": "seinfeld-s03e06",
+      "showTitle": "Seinfeld",
+      "showSlug": "seinfeld",
+      "code": "S03E06",
+      "season": 3,
+      "episodeNumber": 6,
+      "episodeTitle": "The Parking Garage",
+      "tvmazeEpisodeId": 48089
+    },
+    {
+      "id": "seinfeld-s04e11",
+      "showTitle": "Seinfeld",
+      "showSlug": "seinfeld",
+      "code": "S04E11",
+      "season": 4,
+      "episodeNumber": 11,
+      "episodeTitle": "The Contest",
+      "tvmazeEpisodeId": 48117
+    },
+    {
+      "id": "star-trek-deep-space-nine-s01e19",
+      "showTitle": "Star Trek: Deep Space Nine",
+      "showSlug": "star-trek-deep-space-nine",
+      "code": "S01E19",
+      "season": 1,
+      "episodeNumber": 19,
+      "episodeTitle": "Duet",
+      "tvmazeEpisodeId": 44825
+    },
+    {
+      "id": "star-trek-the-next-generation-s02e09",
+      "showTitle": "Star Trek: The Next Generation",
+      "showSlug": "star-trek-the-next-generation",
+      "code": "S02E09",
+      "season": 2,
+      "episodeNumber": 9,
+      "episodeTitle": "The Measure of a Man",
+      "tvmazeEpisodeId": 44490
+    },
+    {
+      "id": "star-trek-the-next-generation-s04e21",
+      "showTitle": "Star Trek: The Next Generation",
+      "showSlug": "star-trek-the-next-generation",
+      "code": "S04E21",
+      "season": 4,
+      "episodeNumber": 21,
+      "episodeTitle": "The Drumhead",
+      "tvmazeEpisodeId": 44550
+    },
+    {
+      "id": "the-bear-s03e08",
+      "showTitle": "The Bear",
+      "showSlug": "the-bear",
+      "code": "S03E08",
+      "season": 3,
+      "episodeNumber": 8,
+      "episodeTitle": "Ice Chips",
+      "tvmazeEpisodeId": 2895682
+    },
+    {
+      "id": "the-good-place-s03e10",
+      "showTitle": "The Good Place",
+      "showSlug": "the-good-place",
+      "code": "S03E10",
+      "season": 3,
+      "episodeNumber": 10,
+      "episodeTitle": "Janet(s)",
+      "tvmazeEpisodeId": 1564894
+    },
+    {
+      "id": "the-it-crowd-s02e01",
+      "showTitle": "The IT Crowd",
+      "showSlug": "the-it-crowd",
+      "code": "S02E01",
+      "season": 2,
+      "episodeNumber": 1,
+      "episodeTitle": "The Work Outing",
+      "tvmazeEpisodeId": 49422
+    },
+    {
+      "id": "the-office-s04e13",
+      "showTitle": "The Office",
+      "showSlug": "the-office",
+      "code": "S04E13",
+      "season": 4,
+      "episodeNumber": 13,
+      "episodeTitle": "Dinner Party",
+      "tvmazeEpisodeId": 47705
+    },
+    {
+      "id": "the-simpsons-s11e22",
+      "showTitle": "The Simpsons",
+      "showSlug": "the-simpsons",
+      "code": "S11E22",
+      "season": 11,
+      "episodeNumber": 22,
+      "episodeTitle": "Behind the Laughter",
+      "tvmazeEpisodeId": 5245
+    },
+    {
+      "id": "the-x-files-s01e08",
+      "showTitle": "The X-Files",
+      "showSlug": "the-x-files",
+      "code": "S01E08",
+      "season": 1,
+      "episodeNumber": 8,
+      "episodeTitle": "Ice",
+      "tvmazeEpisodeId": 40427
+    }
+  ]
+}

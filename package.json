@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/comfort-tv-episode-guides",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original curated episode guides for 190+ comfort TV shows: 715 sad/cringe/clip-show skip-list tags, 1,123 holiday specials, and 38 bottle episodes (JSON + CSV).",
+  "homepage": "https://tv.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}
