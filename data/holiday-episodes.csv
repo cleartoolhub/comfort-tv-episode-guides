@@ -4,7 +4,6 @@ id,showTitle,code,season,episodeNumber,episodeTitle,holidayType,tvmazeEpisodeId
 30-rock-s03e06-christmas,30 Rock,S03E06,3,6,Christmas Special,christmas,49191
 30-rock-s04e08-christmas,30 Rock,S04E08,4,8,Secret Santa,christmas,49215
 30-rock-s05e10-christmas,30 Rock,S05E10,5,10,Christmas Attack Zone,christmas,49239
-30-rock-s07e08-christmas,30 Rock,S07E08,7,8,My Whole Life Is Thunder,christmas,49282
 3rd-rock-from-the-sun-s02e12-christmas,3rd Rock from the Sun,S02E12,2,12,Jolly Old St. Dick,christmas,101455
 abbott-elementary-s02e10-christmas,Abbott Elementary,S02E10,2,10,Holiday Hookah,christmas,2373260
 abbott-elementary-s04e07-christmas,Abbott Elementary,S04E07,4,7,Winter Show,christmas,3041829
@@ -32,8 +31,8 @@ american-dad-s16e24-christmas,American Dad!,S16E24,16,24,Yule. Tide. Repeat.,chr
 american-dad-s18e22-christmas,American Dad!,S18E22,18,22,The Grounch,christmas,2443864
 american-dad-s19e22-christmas,American Dad!,S19E22,19,22,Into the Jingleverse,christmas,2674312
 american-dad-s20e09-christmas,American Dad!,S20E09,20,9,Nasty Christmas,christmas,3066470
+aqua-teen-hunger-force-sp01-christmas,Aqua Teen Hunger Force,SP01,0,1,A PE Christmas,christmas,35096
 aqua-teen-hunger-force-s01e18-christmas,Aqua Teen Hunger Force,S01E18,1,18,Cybernetic Ghost of Christmas Past from the Future,christmas,34984
-aqua-teen-hunger-force-s03e11-christmas,Aqua Teen Hunger Force,S03E11,3,11,T-Shirt of the Living Dead,christmas,35019
 arrested-development-s01e07-christmas,Arrested Development,S01E07,1,7,In God We Trust,christmas,31387
 arrested-development-s02e06-christmas,Arrested Development,S02E06,2,6,Afternoon Delight,christmas,31408
 batman-the-animated-series-s01e38-christmas,Batman: The Animated Series,S01E38,1,38,Christmas with the Joker,christmas,66819
@@ -45,6 +44,8 @@ bewitched-s07e13-christmas,Bewitched,S07E13,7,13,Sisters at Heart,christmas,7443
 big-mouth-s05e08-christmas,Big Mouth,S05E08,5,8,A Very Big Mouth Christmas,christmas,2203060
 bluey-s01e52-christmas,Bluey,S01E52,1,52,Verandah Santa,christmas,1773128
 bluey-s02e51-christmas,Bluey,S02E51,2,51,Christmas Swim,christmas,1971184
+bojack-horseman-sp01-christmas,BoJack Horseman,SP01,0,1,Sabrina's Christmas Wish,christmas,160740
+bobs-burgers-sp01-christmas,Bob's Burgers,SP01,0,1,On the Fort Day of Christmas,christmas,3841321
 bobs-burgers-s03e09-christmas,Bob's Burgers,S03E09,3,9,God Rest Ye Merry Gentle-Mannequins,christmas,7445
 bobs-burgers-s04e08-christmas,Bob's Burgers,S04E08,4,8,Christmas in the Car,christmas,7467
 bobs-burgers-s05e06-christmas,Bob's Burgers,S05E06,5,6,Father of the Bob,christmas,45310
@@ -86,8 +87,23 @@ corner-gas-s03e13-christmas,Corner Gas,S03E13,3,13,Merry Gasmas,christmas,297561
 corner-gas-s05e15-christmas,Corner Gas,S05E15,5,15,No Time Like the Presents,christmas,297601
 curb-your-enthusiasm-s03e09-christmas,Curb Your Enthusiasm,S03E09,3,9,"Mary, Joseph and Larry",christmas,51137
 dawsons-creek-s06e10-christmas,Dawson's Creek,S06E10,6,10,Merry Mayhem,christmas,78738
-derry-girls-s02e06-christmas,Derry Girls,S02E06,2,6,The President,christmas,1631064
+doctor-who-sp01-christmas,Doctor Who,SP01,0,1,The Christmas Invasion,christmas,13961
+doctor-who-sp02-christmas,Doctor Who,SP02,0,2,The Runaway Bride,christmas,13963
+doctor-who-sp04-christmas,Doctor Who,SP04,0,4,Voyage of the Damned,christmas,13966
+doctor-who-sp05-christmas,Doctor Who,SP05,0,5,The Next Doctor,christmas,13969
+doctor-who-sp08-christmas,Doctor Who,SP08,0,8,The End of Time - Part One,christmas,1201842
+doctor-who-sp10-christmas,Doctor Who,SP10,0,10,A Christmas Carol,christmas,13977
+doctor-who-sp11-christmas,Doctor Who,SP11,0,11,"The Doctor, the Widow and the Wardrobe",christmas,13990
+doctor-who-sp12-christmas,Doctor Who,SP12,0,12,The Snowmen,christmas,14005
+doctor-who-sp14-christmas,Doctor Who,SP14,0,14,The Time of the Doctor,christmas,14016
+doctor-who-sp15-christmas,Doctor Who,SP15,0,15,Last Christmas,christmas,45805
+doctor-who-sp16-christmas,Doctor Who,SP16,0,16,The Husbands of River Song,christmas,257594
+doctor-who-sp17-christmas,Doctor Who,SP17,0,17,The Return of Doctor Mysterio,christmas,651436
+doctor-who-sp18-christmas,Doctor Who,SP18,0,18,Twice Upon a Time,christmas,1229491
+downton-abbey-sp01-christmas,Downton Abbey,SP01,0,1,Christmas at Downton Abbey,christmas,623241
+downton-abbey-sp02-christmas,Downton Abbey,SP02,0,2,A Journey to the Highlands,christmas,623240
 eastbound-and-down-s04e07-christmas,Eastbound & Down,S04E07,4,7,Chapter 28,christmas,104159
+eureka-sp01-christmas,Eureka,SP01,0,1,Do You See What I See,christmas,49852
 eureka-s04e10-christmas,Eureka,S04E10,4,10,O' Little Town...,christmas,49827
 everybody-hates-chris-s01e11-christmas,Everybody Hates Chris,S01E11,1,11,Everybody Hates Christmas,christmas,61097
 everybody-hates-chris-s02e10-christmas,Everybody Hates Chris,S02E10,2,10,Everybody Hates Kris,christmas,61118
@@ -116,6 +132,7 @@ family-matters-s06e11-christmas,Family Matters,S06E11,6,11,Miracle on Elm Street
 family-matters-s07e11-christmas,Family Matters,S07E11,7,11,Fa La La La Laagghh!,christmas,108957
 family-matters-s08e13-christmas,Family Matters,S08E13,8,13,It Came Upon a Midnight Clear,christmas,108983
 family-matters-s09e11-christmas,Family Matters,S09E11,9,11,Deck the Malls,christmas,109005
+father-ted-sp01-christmas,Father Ted,SP01,0,1,A Christmassy Ted,christmas,219642
 frasier-s01e12-christmas,Frasier,S01E12,1,12,Miracle on Third or Fourth Street,christmas,49452
 frasier-s03e09-christmas,Frasier,S03E09,3,9,Frasier Grinch,christmas,49497
 frasier-s05e09-christmas,Frasier,S05E09,5,9,Perspectives on Christmas,christmas,49545
@@ -144,6 +161,14 @@ futurama-s04e02-christmas,Futurama,S04E02,4,2,A Tale of Two Santas,christmas,493
 futurama-s06e13-christmas,Futurama,S06E13,6,13,The Futurama Holiday Spectacular,christmas,49372
 futurama-s11e06-christmas,Futurama,S11E06,11,6,I Know What You Did Next Xmas,christmas,2557094
 glow-s03e10-christmas,GLOW,S03E10,3,10,A Very GLOW Christmas,christmas,1693154
+gavin-and-stacey-sp01-christmas,Gavin & Stacey,SP01,0,1,Christmas Special,christmas,183347
+gavin-and-stacey-sp02-christmas,Gavin & Stacey,SP02,0,2,Christmas Special 2019,christmas,1662189
+ghosts-uk-sp01-christmas,Ghosts,SP01,0,1,The Ghost of Christmas,christmas,1983826
+ghosts-uk-sp02-christmas,Ghosts,SP02,0,2,He Came!,christmas,2228596
+ghosts-sp03-christmas,Ghosts,SP03,0,3,Died Hard: A Ghosts Christmas Special - Part One,christmas,3799834
+ghosts-uk-sp03-christmas,Ghosts,SP03,0,3,It's Behind You,christmas,2443664
+ghosts-sp04-christmas,Ghosts,SP04,0,4,Died Hard: A Ghosts Christmas Special - Part Two,christmas,3806424
+ghosts-uk-sp04-christmas,Ghosts,SP04,0,4,A Christmas Gift,christmas,2697242
 ghosts-s02e09-christmas,Ghosts,S02E09,2,9,"The Christmas Spirit, Part One",christmas,2431989
 ghosts-s02e10-christmas,Ghosts,S02E10,2,10,"The Christmas Spirit, Part Two",christmas,2434815
 ghosts-s04e08-christmas,Ghosts,S04E08,4,8,A Very Arondekar Christmas Part 1,christmas,3031773
@@ -152,7 +177,6 @@ ghosts-s05e09-christmas,Ghosts,S05E09,5,9,It's a Wonderful Christmas Carol: Part
 ghosts-s05e10-christmas,Ghosts,S05E10,5,10,It's a Wonderful Christmas Carol: Part Two,christmas,3400605
 gilmore-girls-s01e10-christmas,Gilmore Girls,S01E10,1,10,Forgiveness and Stuff,christmas,47496
 gilmore-girls-s02e10-christmas,Gilmore Girls,S02E10,2,10,The Bracebridge Dinner,christmas,47517
-gilmore-girls-s05e11-christmas,Gilmore Girls,S05E11,5,11,Women of Questionable Morals,christmas,47584
 gilmore-girls-s07e10-christmas,Gilmore Girls,S07E10,7,10,Merry Fisticuffs,christmas,47627
 gilmore-girls-s07e11-christmas,Gilmore Girls,S07E11,7,11,Santa's Secret Stuff,christmas,47628
 gossip-girl-s01e11-christmas,Gossip Girl,S01E11,1,11,Roman Holiday,christmas,53171
@@ -186,6 +210,9 @@ its-always-sunny-in-philadelphia-s06e13-christmas,It's Always Sunny in Philadelp
 just-shoot-me-s02e09-christmas,Just Shoot Me!,S02E09,2,9,"Jesus, It's Christmas",christmas,162709
 just-shoot-me-s03e10-christmas,Just Shoot Me!,S03E10,3,10,How the Finch Stole Christmas,christmas,162735
 just-shoot-me-s06e09-christmas,Just Shoot Me!,S06E09,6,9,Christmas? Christmas!,christmas,162805
+keeping-up-appearances-sp01-christmas,Keeping Up Appearances,SP01,0,1,The Father Christmas Suit,christmas,447418
+keeping-up-appearances-sp03-christmas,Keeping Up Appearances,SP03,0,3,1994 Christmas Special,christmas,447423
+keeping-up-appearances-sp04-christmas,Keeping Up Appearances,SP04,0,4,1995 Christmas Special,christmas,447425
 king-of-the-hill-s02e11-christmas,King of the Hill,S02E11,2,11,The Unbearable Blindness of Laying,christmas,8636
 king-of-the-hill-s03e09-christmas,King of the Hill,S03E09,3,9,"Pretty, Pretty Dresses",christmas,8657
 king-of-the-hill-s05e08-christmas,King of the Hill,S05E08,5,8,'Twas the Nut Before Christmas,christmas,8705
@@ -198,6 +225,7 @@ last-man-standing-s04e11-christmas,Last Man Standing,S04E11,4,11,Wedding Plannin
 last-man-standing-s05e11-christmas,Last Man Standing,S05E11,5,11,Gift of the Wise Man,christmas,402663
 last-man-standing-s06e11-christmas,Last Man Standing,S06E11,6,11,My Name is Rob,christmas,995846
 last-man-standing-s07e09-christmas,Last Man Standing,S07E09,7,9,The Gift of the Mike Guy,christmas,1564868
+letterkenny-sp04-christmas,Letterkenny,SP04,0,4,The Three Wise Men,christmas,1570135
 leverage-s03e14-christmas,Leverage,S03E14,3,14,"The Ho, Ho, Ho Job",christmas,58335
 life-in-pieces-s01e11-christmas,Life in Pieces,S01E11,1,11,College Stealing Santa Caroling,christmas,480198
 life-in-pieces-s03e08-christmas,Life in Pieces,S03E08,3,8,The Twelve Shorts of Christmas,christmas,1364745
@@ -221,10 +249,8 @@ modern-family-s01e10-christmas,Modern Family,S01E10,1,10,Undeck the Halls,christ
 modern-family-s03e10-christmas,Modern Family,S03E10,3,10,Express Christmas,christmas,4626
 modern-family-s05e10-christmas,Modern Family,S05E10,5,10,The Old Man & the Tree,christmas,4722
 modern-family-s07e09-christmas,Modern Family,S07E09,7,9,White Christmas,christmas,402674
-modern-family-s08e10-christmas,Modern Family,S08E10,8,10,Ringmaster Keifth,christmas,1010377
 modern-family-s10e10-christmas,Modern Family,S10E10,10,10,Stuck in a Moment,christmas,1563149
 modern-family-s11e09-christmas,Modern Family,S11E09,11,9,The Last Christmas,christmas,1751971
-mom-s06e08-christmas,Mom,S06E08,6,8,Jell-O Shots and the Truth about Santa,christmas,1545004
 mom-s06e11-christmas,Mom,S06E11,6,11,Foot Powder and Five Feet of Vodka,christmas,1565915
 mom-s07e10-christmas,Mom,S07E10,7,10,Higgledy-Piggledy and a Cat Show,christmas,1759873
 monk-s04e09-christmas,Monk,S04E09,4,9,Mr. Monk and the Secret Santa,christmas,49906
@@ -239,7 +265,6 @@ ncis-s06e11-christmas,NCIS,S06E11,6,11,Silent Night,christmas,2407
 ncis-s10e10-christmas,NCIS,S10E10,10,10,You Better Watch Out,christmas,2503
 ncis-s12e10-christmas,NCIS,S12E10,12,10,House Rules,christmas,57532
 ncis-s14e10-christmas,NCIS,S14E10,14,10,The Tie That Binds,christmas,993529
-ncis-s17e10-christmas,NCIS,S17E10,17,10,The North Pole,christmas,1761006
 ncis-s22e09-christmas,NCIS,S22E09,22,9,Humbug,christmas,3034721
 ncis-s23e09-christmas,NCIS,S23E09,23,9,Heaven and Nature,christmas,3401744
 new-girl-s01e09-christmas,New Girl,S01E09,1,9,The 23rd,christmas,2156
@@ -256,6 +281,7 @@ peep-show-s07e05-christmas,Peep Show,S07E05,7,5,Seasonal Beatings,christmas,3513
 phineas-and-ferb-s02e37-christmas,Phineas and Ferb,S02E37,2,37,Phineas and Ferb Christmas Vacation!,christmas,242821
 phineas-and-ferb-s03e27-christmas,Phineas and Ferb,S03E27,3,27,A Phineas and Ferb Family Christmas,christmas,59218
 phineas-and-ferb-s06e03-christmas,Phineas and Ferb,S06E03,6,3,Doofenclaus and the Curse of the Pirate Santa,christmas,3843605
+psych-s02e10-christmas,Psych,S02E10,2,10,Gus' Dad May Have Killed an Old Guy,christmas,46560
 psych-s03e09-christmas,Psych,S03E09,3,9,Christmas Joy,christmas,46575
 psych-s05e14-christmas,Psych,S05E14,5,14,The Polarizing Express,christmas,46612
 raising-hope-s01e11-christmas,Raising Hope,S01E11,1,11,Toy Story,christmas,54814
@@ -284,14 +310,17 @@ sabrina-the-teenage-witch-s05e10-christmas,Sabrina the Teenage Witch,S05E10,5,10
 sabrina-the-teenage-witch-s07e09-christmas,Sabrina the Teenage Witch,S07E09,7,9,"It's a Hot, Hot, Hot, Hot Christmas",christmas,96467
 saved-by-the-bell-s03e24-christmas,Saved by the Bell,S03E24,3,24,Home for Christmas (1),christmas,109266
 saved-by-the-bell-s03e25-christmas,Saved by the Bell,S03E25,3,25,Home for Christmas (2),christmas,109267
+schitts-creek-sp01-christmas,Schitt's Creek,SP01,0,1,"Merry Christmas, Johnny Rose",christmas,1576290
 scrubs-s01e11-christmas,Scrubs,S01E11,1,11,My Own Personal Jesus,christmas,48292
 scrubs-s04e12-christmas,Scrubs,S04E12,4,12,My Best Moment,christmas,48361
 seinfeld-s03e12-christmas,Seinfeld,S03E12,3,12,The Red Dot,christmas,48095
 seinfeld-s04e13-christmas,Seinfeld,S04E13,4,13,The Pick,christmas,48119
 seinfeld-s06e10-christmas,Seinfeld,S06E10,6,10,The Race,christmas,48162
 seinfeld-s09e10-christmas,Seinfeld,S09E10,9,10,The Strike,christmas,48232
+shameless-2004-sp01-christmas,Shameless,SP01,0,1,Christmas in Chatsworth,christmas,65929
 single-parents-s01e10-christmas,Single Parents,S01E10,1,10,The Magic Box,christmas,1563181
 single-parents-s02e10-christmas,Single Parents,S02E10,2,10,Good Holidays to You,christmas,1751983
+solar-opposites-sp01-christmas,Solar Opposites,SP01,0,1,A Very Solar Holiday Opposites Special,christmas,2217148
 south-park-s01e09-christmas,South Park,S01E09,1,9,"Mr. Hankey, the Christmas Poo",christmas,7927
 south-park-s02e16-christmas,South Park,S02E16,2,16,Merry Christmas Charlie Manson!,christmas,7947
 south-park-s03e15-christmas,South Park,S03E15,3,15,Mr. Hankey's Christmas Classics,christmas,7964
@@ -299,14 +328,13 @@ south-park-s04e17-christmas,South Park,S04E17,4,17,A Very Crappy Christmas,chris
 south-park-s06e17-christmas,South Park,S06E17,6,17,Red Sleigh Down,christmas,8014
 south-park-s07e15-christmas,South Park,S07E15,7,15,It's Christmas in Canada,christmas,8029
 south-park-s08e14-christmas,South Park,S08E14,8,14,Woodland Critter Christmas,christmas,8043
-south-park-s21e03-christmas,South Park,S21E03,21,3,Holiday Special,christmas,1299704
-south-park-s22e03-christmas,South Park,S22E03,22,3,The Problem with a Poo,christmas,1536451
 south-park-s23e10-christmas,South Park,S23E10,23,10,Christmas Snow,christmas,1750710
 south-park-s28e05-christmas,South Park,S28E05,28,5,The Crap Out,christmas,3314520
 spin-city-s02e12-christmas,Spin City,S02E12,2,12,Miracle Near 34th Street,christmas,57840
 spin-city-s03e12-christmas,Spin City,S03E12,3,12,Monkey Business,christmas,57864
 spin-city-s04e12-christmas,Spin City,S04E12,4,12,My Dinner with Caitlin (a.k.a. Christmas 1999),christmas,57890
 spin-city-s06e12-christmas,Spin City,S06E12,6,12,An Office and a Gentleman,christmas,57939
+spongebob-squarepants-sp01-christmas,SpongeBob SquarePants,SP01,0,1,Christmas Who?,christmas,
 spongebob-squarepants-s09e39-christmas,SpongeBob SquarePants,S09E39,9,39,It's a SpongeBob Christmas!,christmas,254914
 spongebob-squarepants-s13e17-christmas,SpongeBob SquarePants,S13E17,13,17,SpongeBob's Road to Christmas,christmas,2315485
 spongebob-squarepants-s15e03-christmas,SpongeBob SquarePants,S15E03,15,3,Sandy's Country Christmas,christmas,3063859
@@ -318,7 +346,6 @@ step-by-step-s07e10-christmas,Step by Step,S07E10,7,10,Too Many Santas,christmas
 suburgatory-s01e09-christmas,Suburgatory,S01E09,1,9,The Nutcracker,christmas,72756
 suburgatory-s02e07-christmas,Suburgatory,S02E07,2,7,Krampus,christmas,72776
 supernatural-s03e08-christmas,Supernatural,S03E08,3,8,A Very Supernatural Christmas,christmas,1042
-supernatural-s14e09-christmas,Supernatural,S14E09,14,9,The Spear,christmas,1523876
 superstore-s02e08-christmas,Superstore,S02E08,2,8,Seasonal Help,christmas,926950
 superstore-s03e07-christmas,Superstore,S03E07,3,7,Christmas Eve,christmas,1337660
 superstore-s05e10-christmas,Superstore,S05E10,5,10,Negotiations,christmas,1764521
@@ -334,7 +361,6 @@ the-big-bang-theory-s03e11-christmas,The Big Bang Theory,S03E11,3,11,The Materna
 the-big-bang-theory-s06e11-christmas,The Big Bang Theory,S06E11,6,11,The Santa Simulation,christmas,3034
 the-big-bang-theory-s07e11-christmas,The Big Bang Theory,S07E11,7,11,The Cooper Extraction,christmas,3058
 the-big-bang-theory-s08e11-christmas,The Big Bang Theory,S08E11,8,11,The Clean Room Infiltration,christmas,50184
-the-big-bang-theory-s11e11-christmas,The Big Bang Theory,S11E11,11,11,The Celebration Reverberation,christmas,1360390
 the-dick-van-dyke-show-s03e13-christmas,The Dick Van Dyke Show,S03E13,3,13,The Alan Brady Show Presents,christmas,222925
 the-drew-carey-show-s04e12-christmas,The Drew Carey Show,S04E12,4,12,Drew Dates a Senior,christmas,131975
 the-drew-carey-show-s04e13-christmas,The Drew Carey Show,S04E13,4,13,Drew's Holiday Punch,christmas,131976
@@ -349,6 +375,17 @@ the-goldbergs-s08e07-christmas,The Goldbergs,S08E07,8,7,Hanukkah on the Seas,chr
 the-goldbergs-s10e10-christmas,The Goldbergs,S10E10,10,10,Worst Grinch Ever,christmas,2420019
 the-golden-girls-s02e11-christmas,The Golden Girls,S02E11,2,11,'Twas the Nightmare Before Christmas,christmas,63896
 the-golden-girls-s05e12-christmas,The Golden Girls,S05E12,5,12,Have Yourself a Very Little Christmas,christmas,63974
+the-great-british-bake-off-sp01-christmas,The Great British Bake Off,SP01,0,1,2016 Christmas Specials: Episode 1,christmas,1023746
+the-great-british-bake-off-sp02-christmas,The Great British Bake Off,SP02,0,2,2016 Christmas Specials: Episode 2,christmas,1024053
+the-great-british-bake-off-sp03-christmas,The Great British Bake Off,SP03,0,3,The Great Christmas Bake Off,christmas,1369957
+the-great-british-bake-off-sp05-christmas,The Great British Bake Off,SP05,0,5,The Great Christmas Bake Off,christmas,1574692
+the-great-british-bake-off-sp07-christmas,The Great British Bake Off,SP07,0,7,The Great Christmas Bake Off,christmas,1775890
+the-great-british-bake-off-sp09-christmas,The Great British Bake Off,SP09,0,9,The Great Christmas Bake Off 2020,christmas,1986083
+the-great-british-bake-off-sp11-christmas,The Great British Bake Off,SP11,0,11,The Great Christmas Bake Off,christmas,2227892
+the-great-british-bake-off-sp13-christmas,The Great British Bake Off,SP13,0,13,The Great Christmas Bake Off,christmas,2443879
+the-great-british-bake-off-sp15-christmas,The Great British Bake Off,SP15,0,15,The Great Christmas Bake Off,christmas,2705390
+the-great-british-bake-off-sp17-christmas,The Great British Bake Off,SP17,0,17,The Great Christmas Bake Off 2024,christmas,3075309
+the-great-british-bake-off-sp19-christmas,The Great British Bake Off,SP19,0,19,The Great Christmas Bake Off 2025,christmas,3459262
 the-great-north-s02e10-christmas,The Great North,S02E10,2,10,Dip The Halls Adventure,christmas,2222042
 the-great-north-s03e10-christmas,The Great North,S03E10,3,10,Xmas With The Skanks Adventure,christmas,2436435
 the-inbetweeners-s01e06-christmas,The Inbetweeners,S01E06,1,6,Xmas Party,christmas,92425
@@ -375,13 +412,10 @@ the-middle-s06e09-christmas,The Middle,S06E09,6,9,The Christmas Wall,christmas,4
 the-middle-s07e10-christmas,The Middle,S07E10,7,10,No Silent Night,christmas,414647
 the-middle-s08e09-christmas,The Middle,S08E09,8,9,A Very Marry Christmas,christmas,995844
 the-middle-s09e10-christmas,The Middle,S09E10,9,10,The Christmas Miracle,christmas,1352663
-the-middle-s09e11-christmas,The Middle,S09E11,9,11,New Year's Revelations,christmas,1372839
 the-mindy-project-s01e09-christmas,The Mindy Project,S01E09,1,9,Josh and Mindy's Christmas Party,christmas,4203
-the-mindy-project-s01e18-christmas,The Mindy Project,S01E18,1,18,Danny's Friend,christmas,4212
 the-mindy-project-s02e11-christmas,The Mindy Project,S02E11,2,11,Christmas Party Sex Trap,christmas,4229
 the-mindy-project-s03e11-christmas,The Mindy Project,S03E11,3,11,Christmas,christmas,46277
 the-nanny-s01e08-christmas,The Nanny,S01E08,1,8,Christmas Episode,christmas,103530
-the-nanny-s03e12-christmas,The Nanny,S03E12,3,12,The Kibbutz,christmas,103582
 the-nanny-s03e14-christmas,The Nanny,S03E14,3,14,Oy to the World,christmas,103584
 the-nanny-s06e10-christmas,The Nanny,S06E10,6,10,The Hanukkah Story,christmas,103656
 the-o-c-s01e13-christmas,The O.C.,S01E13,1,13,The Best Chrismukkah Ever,christmas,68592
@@ -416,6 +450,8 @@ the-simpsons-s30e10-christmas,The Simpsons,S30E10,30,10,'Tis the 30th Season,chr
 the-simpsons-s31e10-christmas,The Simpsons,S31E10,31,10,"Bobby, It's Cold Outside",christmas,1760187
 the-simpsons-s32e10-christmas,The Simpsons,S32E10,32,10,A Springfield Summer Christmas for Christmas,christmas,1967387
 the-twilight-zone-s02e11-christmas,The Twilight Zone,S02E11,2,11,The Night of the Meek,christmas,69534
+the-vicar-of-dibley-sp02-christmas,The Vicar of Dibley,SP02,0,2,The Christmas Lunch Incident,christmas,139135
+the-vicar-of-dibley-sp03-christmas,The Vicar of Dibley,SP03,0,3,Merry Christmas,christmas,139144
 the-vicar-of-dibley-s03e02-christmas,The Vicar of Dibley,S03E02,3,2,Winter,christmas,139141
 the-west-wing-s01e10-christmas,The West Wing,S01E10,1,10,In Excelsis Deo,christmas,47291
 the-west-wing-s02e10-christmas,The West Wing,S02E10,2,10,Noël,christmas,47313
@@ -431,7 +467,6 @@ unbreakable-kimmy-schmidt-s02e08-christmas,Unbreakable Kimmy Schmidt,S02E08,2,8,
 veep-s05e07-christmas,Veep,S05E07,5,7,Congressional Ball,christmas,717458
 veep-s05e08-christmas,Veep,S05E08,5,8,Camp David,christmas,667497
 veronica-mars-s01e10-christmas,Veronica Mars,S01E10,1,10,An Echolls' Family Christmas,christmas,43254
-veronica-mars-s02e10-christmas,Veronica Mars,S02E10,2,10,One Angry Veronica,christmas,43276
 we-bare-bears-s02e23-christmas,We Bare Bears,S02E23,2,23,Christmas Parties,christmas,983299
 we-bare-bears-s03e39-christmas,We Bare Bears,S03E39,3,39,The Perfect Tree,christmas,1362952
 we-bare-bears-s04e32-christmas,We Bare Bears,S04E32,4,32,Christmas Movies,christmas,1570034
@@ -458,7 +493,6 @@ adventure-time-s03e12-halloween,Adventure Time,S03E12,3,12,The Creeps,halloween,
 adventure-time-s03e13-halloween,Adventure Time,S03E13,3,13,From Bad to Worse,halloween,30070
 american-dad-s06e03-halloween,American Dad!,S06E03,6,3,Best Little Horror House in Langley Falls,halloween,14225
 american-dad-s09e02-halloween,American Dad!,S09E02,9,2,Poltergasm,halloween,14280
-american-dad-s18e18-halloween,American Dad!,S18E18,18,18,Please Please Jeff,halloween,2428945
 american-dad-s19e15-halloween,American Dad!,S19E15,19,15,Z.O.I.N.C.S.,halloween,2667975
 bewitched-s01e07-halloween,Bewitched,S01E07,1,7,The Witches Are Out,halloween,74233
 bewitched-s02e07-halloween,Bewitched,S02E07,2,7,Trick or Treat,halloween,74269
@@ -506,11 +540,7 @@ community-s02e06-halloween,Community,S02E06,2,6,Epidemiology,halloween,31219
 community-s03e05-halloween,Community,S03E05,3,5,Horror Fiction in Seven Spooky Steps,halloween,31242
 community-s04e02-halloween,Community,S04E02,4,2,Paranormal Parentage,halloween,31261
 cougar-town-s02e06-halloween,Cougar Town,S02E06,2,6,You Don't Know How It Feels,halloween,31315
-criminal-minds-s06e06-halloween,Criminal Minds,S06E06,6,6,Devil's Night,halloween,4859
-criminal-minds-s08e05-halloween,Criminal Minds,S08E05,8,5,The Good Earth,halloween,4906
-criminal-minds-s10e05-halloween,Criminal Minds,S10E05,10,5,Boxed In,halloween,14888
 curb-your-enthusiasm-s02e03-halloween,Curb Your Enthusiasm,S02E03,2,3,Trick or Treat,halloween,51121
-daria-s03e04-halloween,Daria,S03E04,3,4,Depth Takes a Holiday,halloween,199230
 dawsons-creek-s05e09-halloween,Dawson's Creek,S05E09,5,9,Four Scary Stories,halloween,78714
 dawsons-creek-s06e06-halloween,Dawson's Creek,S06E06,6,6,Living Dead Girl,halloween,78734
 derry-girls-s03e06-halloween,Derry Girls,S03E06,3,6,Halloween,halloween,2323333
@@ -523,7 +553,6 @@ everybody-hates-chris-s01e06-halloween,Everybody Hates Chris,S01E06,1,6,Everybod
 everybody-loves-raymond-s03e06-halloween,Everybody Loves Raymond,S03E06,3,6,Halloween Candy,halloween,54065
 f-is-for-family-s01e04-halloween,F is for Family,S01E04,1,4,'F' is for Halloween,halloween,521483
 family-guy-s09e04-halloween,Family Guy,S09E04,9,4,Halloween on Spooner Street,halloween,5706
-family-guy-s11e02-halloween,Family Guy,S11E02,11,2,Ratings Guy,halloween,5745
 family-guy-s20e03-halloween,Family Guy,S20E03,20,3,Must Love Dogs,halloween,2172947
 family-matters-s02e07-halloween,Family Matters,S02E07,2,7,Dog Day Halloween,halloween,108830
 family-matters-s04e07-halloween,Family Matters,S04E07,4,7,Whose Kid Is It Anyway?,halloween,108880
@@ -538,6 +567,8 @@ fresh-off-the-boat-s05e03-halloween,Fresh Off the Boat,S05E03,5,3,Workin' the 'w
 fresh-off-the-boat-s06e05-halloween,Fresh Off the Boat,S06E05,6,5,Hal-lou-ween,halloween,1726659
 friends-s08e06-halloween,Friends,S08E06,8,6,The One With the Halloween Party,halloween,40821
 futurama-s03e01-halloween,Futurama,S03E01,3,1,The Honking,halloween,49317
+ghosts-sp01-halloween,Ghosts,SP01,0,1,Halloween 6: The Mirror - Part One,halloween,3684533
+ghosts-sp02-halloween,Ghosts,SP02,0,2,Halloween 6: The Mirror - Part Two,halloween,3684534
 ghosts-s01e05-halloween,Ghosts,S01E05,1,5,Halloween,halloween,2190802
 ghosts-s02e05-halloween,Ghosts,S02E05,2,5,Halloween 2: The Ghost of Hetty's Past,halloween,2394587
 ghosts-s03e04-halloween,Ghosts,S03E04,3,4,Halloween 3: The Guest Who Wouldn't Leave,halloween,2744897
@@ -571,6 +602,7 @@ last-man-standing-s04e05-halloween,Last Man Standing,S04E05,4,5,School Merger,ha
 last-man-standing-s05e06-halloween,Last Man Standing,S05E06,5,6,Halloween,halloween,365293
 last-man-standing-s06e05-halloween,Last Man Standing,S06E05,6,5,Trick or Treat,halloween,939447
 last-man-standing-s07e04-halloween,Last Man Standing,S07E04,7,4,Bride of Prankenstein,halloween,1540575
+letterkenny-sp02-halloween,Letterkenny,SP02,0,2,The Haunting of MoDean's II,halloween,1331145
 m-a-s-h-s11e02-halloween,M*A*S*H,S11E02,11,2,Trick or Treatment,halloween,58744
 malcolm-in-the-middle-s02e02-halloween,Malcolm in the Middle,S02E02,2,2,Halloween Approximately,halloween,53301
 malcolm-in-the-middle-s07e04-halloween,Malcolm in the Middle,S07E04,7,4,Halloween,halloween,53416
@@ -588,10 +620,8 @@ my-name-is-earl-s01e04-halloween,My Name Is Earl,S01E04,1,4,Faked My Own Death,h
 my-name-is-earl-s04e08-halloween,My Name Is Earl,S04E08,4,8,Little Bad Voodoo Brother,halloween,59685
 mythbusters-s13e04-halloween,Mythbusters,S13E04,13,4,Fright Night,halloween,34772
 ncis-s04e06-halloween,NCIS,S04E06,4,6,Witch Hunt,halloween,2359
-ncis-s06e06-halloween,NCIS,S06E06,6,6,Murder 2.0,halloween,2402
 ncis-s07e05-halloween,NCIS,S07E05,7,5,Code of Conduct,halloween,2426
 ncis-s08e06-halloween,NCIS,S08E06,8,6,Cracked,halloween,2451
-ncis-s12e06-halloween,NCIS,S12E06,12,6,Parental Guidance Suggested,halloween,2547
 ncis-s16e06-halloween,NCIS,S16E06,16,6,Beneath the Surface,halloween,1540238
 ncis-s22e03-halloween,NCIS,S22E03,22,3,The Trouble with Hal,halloween,3020428
 new-girl-s02e06-halloween,New Girl,S02E06,2,6,Halloween,halloween,2177
@@ -609,7 +639,6 @@ psych-s05e11-halloween,Psych,S05E11,5,11,In Plain Fright,halloween,46609
 psych-s06e03-halloween,Psych,S06E03,6,3,This Episode Sucks,halloween,46617
 pushing-daisies-s01e05-halloween,Pushing Daisies,S01E05,1,5,Girth,halloween,86812
 raising-hope-s01e05-halloween,Raising Hope,S01E05,1,5,Happy Halloween,halloween,54808
-raising-hope-s01e18-halloween,Raising Hope,S01E18,1,18,Cheaters,halloween,54821
 reba-s05e06-halloween,Reba,S05E06,5,6,Best Li'l Haunted House in Texas,halloween,91710
 regular-show-s03e04-halloween,Regular Show,S03E04,3,4,Terror Tales of The Park,halloween,80629
 regular-show-s04e03-halloween,Regular Show,S04E03,4,3,Terror Tales of the Park II,halloween,80667
@@ -634,11 +663,12 @@ sabrina-the-teenage-witch-s03e06-halloween,Sabrina the Teenage Witch,S03E06,3,6,
 sabrina-the-teenage-witch-s04e06-halloween,Sabrina the Teenage Witch,S04E06,4,6,Episode LXXXI: The Phantom Menace,halloween,96398
 sabrina-the-teenage-witch-s05e06-halloween,Sabrina the Teenage Witch,S05E06,5,6,The Halloween Scene,halloween,96420
 sabrina-the-teenage-witch-s06e04-halloween,Sabrina the Teenage Witch,S06E04,6,4,Murder on the Halloween Express,halloween,96440
-scrubs-s02e10-halloween,Scrubs,S02E10,2,10,My Monster,halloween,48315
 single-parents-s01e05-halloween,Single Parents,S01E05,1,5,"Politician, Freemason, Scientist, Humorist and Diplomat, Ben Franklin",halloween,1540256
 single-parents-s02e06-halloween,Single Parents,S02E06,2,6,"Welcome to Hell, Sickos!",halloween,1732288
 smiling-friends-s01e04-halloween,Smiling Friends,S01E04,1,4,A Silly Halloween Special,halloween,1838136
 smiling-friends-s03e04-halloween,Smiling Friends,S03E04,3,4,Curse of the Green Halloween Witch,halloween,3387097
+solar-opposites-sp02-halloween,Solar Opposites,SP02,0,2,A Sinister Halloween Scary Opposites Solar Special,halloween,2395565
+solar-opposites-sp04-halloween,Solar Opposites,SP04,0,4,The Solar Opposites Halloween Special 2: The Hunt for Brown October,halloween,2956149
 south-park-s01e07-halloween,South Park,S01E07,1,7,Pinkeye,halloween,7925
 south-park-s02e15-halloween,South Park,S02E15,2,15,Spooky Fish,halloween,7946
 south-park-s03e10-halloween,South Park,S03E10,3,10,Korn's Groovy Pirate Ghost Mystery,halloween,7959
@@ -648,7 +678,6 @@ south-park-s17e04-halloween,South Park,S17E04,17,4,Goth Kids 3: Dawn of the Pose
 south-park-s21e06-halloween,South Park,S21E06,21,6,Sons a Witches,halloween,1175034
 south-park-s22e05-halloween,South Park,S22E05,22,5,The Scoots,halloween,1536453
 south-park-s23e05-halloween,South Park,S23E05,23,5,Tegridy Farms Halloween Special,halloween,1707984
-spin-city-s03e11-halloween,Spin City,S03E11,3,11,Local Hero,halloween,57863
 spongebob-squarepants-s01e26-halloween,SpongeBob SquarePants,S01E26,1,26,Scaredy Pants,halloween,62920
 spongebob-squarepants-s03e23-halloween,SpongeBob SquarePants,S03E23,3,23,Graveyard Shift,halloween,62972
 spongebob-squarepants-s16e07-halloween,SpongeBob SquarePants,S16E07,16,7,The Haunted Bucket,halloween,3368426
@@ -684,7 +713,6 @@ the-great-north-s03e06-halloween,The Great North,S03E06,3,6,Blood Actually Adven
 the-king-of-queens-s04e06-halloween,The King of Queens,S04E06,4,6,Ticker Treat,halloween,51271
 the-league-s02e07-halloween,The League,S02E07,2,7,Ghost Monkey,halloween,28174
 the-middle-s02e06-halloween,The Middle,S02E06,2,6,Halloween,halloween,4364
-the-middle-s02e14-halloween,The Middle,S02E14,2,14,Valentine's Day II,halloween,4372
 the-middle-s03e07-halloween,The Middle,S03E07,3,7,Halloween II,halloween,4389
 the-middle-s04e06-halloween,The Middle,S04E06,4,6,Halloween III: The Driving,halloween,4412
 the-middle-s05e05-halloween,The Middle,S05E05,5,5,Halloween IV: The Ghost Story,halloween,4435
@@ -693,7 +721,6 @@ the-middle-s07e06-halloween,The Middle,S07E06,7,6,Halloween VI: Tick Tock Death,
 the-middle-s08e03-halloween,The Middle,S08E03,8,3,Halloween VII: The Heckoning,halloween,945960
 the-middle-s09e04-halloween,The Middle,S09E04,9,4,Halloween VIII: Orson Murder Mystery,halloween,1258586
 the-mindy-project-s01e04-halloween,The Mindy Project,S01E04,1,4,Halloween,halloween,4198
-the-mindy-project-s06e05-halloween,The Mindy Project,S06E05,6,5,Jeremy & Anna's Meryl Streep Costume Party,halloween,1312343
 the-office-s02e05-halloween,The Office,S02E05,2,5,Halloween,halloween,47650
 the-office-s07e06-halloween,The Office,S07E06,7,6,Costume Contest,halloween,47771
 the-office-s08e05-halloween,The Office,S08E05,8,5,Spooked,halloween,47796
@@ -739,13 +766,10 @@ the-simpsons-s36e07-halloween,The Simpsons,S36E07,36,7,Treehouse of Horror Prese
 the-simpsons-s37e03-halloween,The Simpsons,S37E03,37,3,Treehouse of Horror XXXVI,halloween,3378086
 the-simpsons-s38e03-halloween,The Simpsons,S38E03,38,3,Treehouse of Horror Presents: The Revengening,halloween,3773294
 the-simpsons-s38e04-halloween,The Simpsons,S38E04,38,4,Treehouse of Horror XXXVII,halloween,3773293
-the-west-wing-s07e15-halloween,The West Wing,S07E15,7,15,Welcome to Wherever You Are,halloween,47428
-trailer-park-boys-s06e05-halloween,Trailer Park Boys,S06E05,6,5,Halloween 1977,halloween,30801
 two-and-a-half-men-s12e01-halloween,Two and a Half Men,S12E01,12,1,The Ol' Mexican Spinach,halloween,10638
 veronica-mars-s03e05-halloween,Veronica Mars,S03E05,3,5,President Evil,halloween,43293
 we-bare-bears-s03e32-halloween,We Bare Bears,S03E32,3,32,Charlie's Halloween Thing,halloween,1318367
 we-bare-bears-s04e26-halloween,We Bare Bears,S04E26,4,26,Charlie's Halloween Thing 2,halloween,1536159
-what-we-do-in-the-shadows-s03e08-halloween,What We Do in the Shadows,S03E08,3,8,The Wellness Center,halloween,2142070
 will-and-grace-s01e05-halloween,Will & Grace,S01E05,1,5,Boo! Humbug,halloween,50728
 will-and-grace-s05e05-halloween,Will & Grace,S05E05,5,5,"It's the Gay Pumpkin, Charlie Brown",halloween,50826
 young-sheldon-s02e06-halloween,Young Sheldon,S02E06,2,6,Seven Deadly Sins and a Small Carl Sagan,halloween,1541405
@@ -804,7 +828,6 @@ f-is-for-family-s05e04-thanksgiving,F is for Family,S05E04,5,4,Thank You So Much
 family-guy-s10e06-thanksgiving,Family Guy,S10E06,10,6,Thanksgiving,thanksgiving,5726
 family-guy-s13e05-thanksgiving,Family Guy,S13E05,13,5,Turkey Guys,thanksgiving,44348
 family-guy-s14e06-thanksgiving,Family Guy,S14E06,14,6,Peter's Sister,thanksgiving,185256
-family-guy-s16e07-thanksgiving,Family Guy,S16E07,16,7,Petey IV,thanksgiving,1333361
 family-guy-s18e08-thanksgiving,Family Guy,S18E08,18,8,Shanksgiving,thanksgiving,1749354
 frasier-s04e07-thanksgiving,Frasier,S04E07,4,7,A Lilith Thanksgiving,thanksgiving,49519
 frasier-s07e09-thanksgiving,Frasier,S07E09,7,9,The Apparent Trap,thanksgiving,49593
@@ -846,6 +869,7 @@ how-i-met-your-mother-s06e10-thanksgiving,How I Met Your Mother,S06E10,6,10,Blit
 how-i-met-your-mother-s09e14-thanksgiving,How I Met Your Mother,S09E14,9,14,Slapsgiving 3: Slappointment in Slapmarra,thanksgiving,12482
 its-always-sunny-in-philadelphia-s09e10-thanksgiving,It's Always Sunny in Philadelphia,S09E10,9,10,The Gang Squashes Their Beefs,thanksgiving,32633
 just-shoot-me-s05e07-thanksgiving,Just Shoot Me!,S05E07,5,7,The First Thanksgiving,thanksgiving,162781
+king-of-the-hill-s04e07-thanksgiving,King of the Hill,S04E07,4,7,The Hank's Giving Episode,thanksgiving,8680
 king-of-the-hill-s05e04-thanksgiving,King of the Hill,S05E04,5,4,Spin the Choice,thanksgiving,8701
 king-of-the-hill-s07e04-thanksgiving,King of the Hill,S07E04,7,4,Goodbye Normal Jeans,thanksgiving,8743
 last-man-standing-s03e09-thanksgiving,Last Man Standing,S03E09,3,9,Thanksgiving,thanksgiving,1918
@@ -859,7 +883,6 @@ married-with-children-s11e06-thanksgiving,Married... with Children,S11E06,11,6,A
 master-of-none-s02e08-thanksgiving,Master of None,S02E08,2,8,Thanksgiving,thanksgiving,1166079
 mike-and-molly-s01e10-thanksgiving,Mike & Molly,S01E10,1,10,Molly Gets a Hat,thanksgiving,32957
 mike-and-molly-s02e09-thanksgiving,Mike & Molly,S02E09,2,9,Mike Cheats,thanksgiving,32980
-mike-and-molly-s02e10-thanksgiving,Mike & Molly,S02E10,2,10,Molly Needs a Number,thanksgiving,32981
 mike-and-molly-s03e07-thanksgiving,Mike & Molly,S03E07,3,7,Thanksgiving is Cancelled,thanksgiving,33001
 modern-family-s03e09-thanksgiving,Modern Family,S03E09,3,9,Punkin Chunkin,thanksgiving,4624
 modern-family-s06e08-thanksgiving,Modern Family,S06E08,6,8,Three Turkeys,thanksgiving,39620
@@ -868,7 +891,6 @@ modern-family-s08e07-thanksgiving,Modern Family,S08E07,8,7,Thanksgiving Jamboree
 modern-family-s09e07-thanksgiving,Modern Family,S09E07,9,7,Winner Winner Turkey Dinner,thanksgiving,1344066
 modern-family-s11e07-thanksgiving,Modern Family,S11E07,11,7,The Last Thanksgiving,thanksgiving,1749373
 mythbusters-s13e07-thanksgiving,Mythbusters,S13E07,13,7,Food Fables,thanksgiving,34775
-ncis-s10e07-thanksgiving,NCIS,S10E07,10,7,Shell Shock (Part II),thanksgiving,2500
 ncis-s12e09-thanksgiving,NCIS,S12E09,12,9,Grounded,thanksgiving,44341
 ncis-s13e10-thanksgiving,NCIS,S13E10,13,10,Blood Brothers,thanksgiving,410717
 ncis-s14e08-thanksgiving,NCIS,S14E08,14,8,Enemy Combatant,thanksgiving,979244
@@ -879,9 +901,7 @@ new-girl-s02e08-thanksgiving,New Girl,S02E08,2,8,Parents,thanksgiving,2179
 new-girl-s03e10-thanksgiving,New Girl,S03E10,3,10,Thanksgiving III,thanksgiving,2206
 new-girl-s04e09-thanksgiving,New Girl,S04E09,4,9,Thanksgiving IV,thanksgiving,2228
 new-girl-s06e07-thanksgiving,New Girl,S06E07,6,7,Last Thanksgiving,thanksgiving,979325
-new-girl-s07e05-thanksgiving,New Girl,S07E05,7,5,Godparents,thanksgiving,1425932
 northern-exposure-s04e08-thanksgiving,Northern Exposure,S04E08,4,8,Thanksgiving,thanksgiving,45699
-parks-and-recreation-s03e07-thanksgiving,Parks and Recreation,S03E07,3,7,Harvest Festival,thanksgiving,12588
 raising-hope-s01e09-thanksgiving,Raising Hope,S01E09,1,9,Meet the Grandparents,thanksgiving,54812
 raising-hope-s02e07-thanksgiving,Raising Hope,S02E07,2,7,Burt's Parents,thanksgiving,54832
 raising-hope-s03e07-thanksgiving,Raising Hope,S03E07,3,7,Candy Wars,thanksgiving,54854
@@ -975,6 +995,7 @@ abbott-elementary-s05e13-valentines,Abbott Elementary,S05E13,5,13,Candygrams,val
 american-dad-s04e03-valentines,American Dad!,S04E03,4,3,One Little Word,valentines,14187
 american-dad-s05e12-valentines,American Dad!,S05E12,5,12,May the Best Stan Win,valentines,14216
 arrested-development-s01e12-valentines,Arrested Development,S01E12,1,12,Marta Complex,valentines,31392
+big-mouth-sp01-valentines,Big Mouth,SP01,0,1,"Big Mouth Presents ""My Furry Valentine""",valentines,1600880
 bobs-burgers-s03e13-valentines,Bob's Burgers,S03E13,3,13,My Fuzzy Valentine,valentines,7449
 bobs-burgers-s05e11-valentines,Bob's Burgers,S05E11,5,11,Can't Buy Me Math,valentines,117729
 bobs-burgers-s06e07-valentines,Bob's Burgers,S06E07,6,7,The Gene and Courtney Show,valentines,573773
@@ -993,7 +1014,6 @@ chuck-s04e16-valentines,Chuck,S04E16,4,16,Chuck Versus the Masquerade,valentines
 cougar-town-s01e15-valentines,Cougar Town,S01E15,1,15,When a Kid Goes Bad,valentines,31300
 cougar-town-s02e14-valentines,Cougar Town,S02E14,2,14,Cry to Me,valentines,31323
 cougar-town-s04e06-valentines,Cougar Town,S04E06,4,6,Restless,valentines,31352
-criminal-minds-s09e15-valentines,Criminal Minds,S09E15,9,15,Mr. & Mrs. Anderson,valentines,4940
 dawsons-creek-s03e14-valentines,Dawson's Creek,S03E14,3,14,Valentine's Day Massacre,valentines,78673
 desperate-housewives-s01e14-valentines,Desperate Housewives,S01E14,1,14,Love Is in the Air,valentines,50934
 desperate-housewives-s08e13-valentines,Desperate Housewives,S08E13,8,13,Is This What You Call Love?,valentines,51090
@@ -1010,26 +1030,22 @@ fresh-off-the-boat-s05e14-valentines,Fresh Off the Boat,S05E14,5,14,Cupid's Cros
 friends-s01e14-valentines,Friends,S01E14,1,14,The One With the Candy Hearts,valentines,40659
 friends-s06e17-valentines,Friends,S06E17,6,17,The One With Unagi,valentines,40783
 friends-s08e15-valentines,Friends,S08E15,8,15,The One With the Birthing Video,valentines,40830
-full-house-s07e16-valentines,Full House,S07E16,7,16,Joey's Funny Valentine,valentines,109176
 full-house-s08e17-valentines,Full House,S08E17,8,17,Dateless in San Francisco,valentines,109201
 gilmore-girls-s06e15-valentines,Gilmore Girls,S06E15,6,15,A Vineyard Valentine,valentines,47610
 gossip-girl-s05e15-valentines,Gossip Girl,S05E15,5,15,"Crazy, Cupid, Love",valentines,53262
-greys-anatomy-s06e14-valentines,Grey's Anatomy,S06E14,6,14,Valentine's Day Massacre,valentines,3191
 greys-anatomy-s08e14-valentines,Grey's Anatomy,S08E14,8,14,All You Need Is Love,valentines,3237
 happy-endings-s02e13-valentines,Happy Endings,S02E13,2,13,The St. Valentine's Day Maxssacre,valentines,54250
-hey-arnold-s01e10-valentines,Hey Arnold!,S01E10,1,10,Door #16 / Arnold as Cupid,valentines,382205
+harley-quinn-sp01-valentines,Harley Quinn,SP01,0,1,Harley Quinn: A Very Problematic Valentine's Day Special,valentines,2477979
 hey-arnold-s01e20-valentines,Hey Arnold!,S01E20,1,20,Arnold's Valentine,valentines,382215
 home-improvement-s06e16-valentines,Home Improvement,S06E16,6,16,A Funny Valentine,valentines,50119
 house-s03e14-valentines,House,S03E14,3,14,Insensitive,valentines,9090
 how-i-met-your-mother-s05e15-valentines,How I Met Your Mother,S05E15,5,15,Rabbit or Duck,valentines,12387
 how-i-met-your-mother-s06e16-valentines,How I Met Your Mother,S06E16,6,16,Desperation Day,valentines,12412
-how-i-met-your-mother-s06e17-valentines,How I Met Your Mother,S06E17,6,17,Garbage Island,valentines,12413
 how-i-met-your-mother-s07e16-valentines,How I Met Your Mother,S07E16,7,16,The Drunk Train,valentines,12436
-i-love-lucy-s01e15-valentines,I Love Lucy,S01E15,1,15,Lucy Plays Cupid,valentines,245479
 its-always-sunny-in-philadelphia-s12e08-valentines,It's Always Sunny in Philadelphia,S12E08,12,8,The Gang Tends Bar,valentines,1019141
 king-of-the-hill-s06e06-valentines,King of the Hill,S06E06,6,6,I'm with Cupid,valentines,8723
 last-man-standing-s02e13-valentines,Last Man Standing,S02E13,2,13,What's in a Name?,valentines,1904
-last-man-standing-s08e12-valentines,Last Man Standing,S08E12,8,12,I'm With Cupid,valentines,1789026
+letterkenny-sp05-valentines,Letterkenny,SP05,0,5,Valentimes Day,valentines,1601157
 life-in-pieces-s01e16-valentines,Life in Pieces,S01E16,1,16,Tattoo Valentine Guitar Pregnant,valentines,581582
 life-in-pieces-s02e13-valentines,Life in Pieces,S02E13,2,13,Necklace Rescue Chef Negotiator,valentines,1045310
 married-with-children-s02e17-valentines,Married... with Children,S02E17,2,17,"Peggy Loves Al, Yeah Yeah, Yeah",valentines,45352
@@ -1062,15 +1078,13 @@ sabrina-the-teenage-witch-s05e15-valentines,Sabrina the Teenage Witch,S05E15,5,1
 saved-by-the-bell-s04e13-valentines,Saved by the Bell,S04E13,4,13,Isn't It Romantic?,valentines,109281
 single-parents-s01e15-valentines,Single Parents,S01E15,1,15,A Cash-Grab Cooked Up by the Crepe Paper Industry,valentines,1596129
 single-parents-s02e15-valentines,Single Parents,S02E15,2,15,Chez Second Grade,valentines,1794203
+solar-opposites-sp03-valentines,Solar Opposites,SP03,0,3,An Earth Shatteringly Romantic Solar Valentine's Day Opposites Special,valentines,2625102
 south-park-s26e01-valentines,South Park,S26E01,26,1,Cupid Ye,valentines,2475932
 spin-city-s01e16-valentines,Spin City,S01E16,1,16,"Kiss Me, Stupid",valentines,57820
 spongebob-squarepants-s01e32-valentines,SpongeBob SquarePants,S01E32,1,32,Valentine's Day,valentines,62926
-star-trek-lower-decks-s01e05-valentines,Star Trek: Lower Decks,S01E05,1,5,Cupid's Errant Arrow,valentines,1907770
 step-by-step-s02e17-valentines,Step by Step,S02E17,2,17,"Love, Port Washington Style",valentines,165422
 step-by-step-s05e16-valentines,Step by Step,S05E16,5,16,Secret Admirer,valentines,165492
 suburgatory-s02e13-valentines,Suburgatory,S02E13,2,13,Blowtox and Burlap,valentines,72782
-supernatural-s05e14-valentines,Supernatural,S05E14,5,14,My Bloody Valentine,valentines,1086
-supernatural-s11e13-valentines,Supernatural,S11E13,11,13,Love Hurts,valentines,578913
 superstore-s02e13-valentines,Superstore,S02E13,2,13,Valentine's Day,valentines,1012416
 superstore-s04e13-valentines,Superstore,S04E13,4,13,Lovebirds,valentines,1621493
 that-70s-show-s01e16-valentines,That '70s Show,S01E16,1,16,The First Date,valentines,55713
@@ -1087,8 +1101,8 @@ the-golden-girls-s04e15-valentines,The Golden Girls,S04E15,4,15,Valentine's Day,
 the-inbetweeners-s02e02-valentines,The Inbetweeners,S02E02,2,2,Work Experience,valentines,92427
 the-king-of-queens-s01e16-valentines,The King of Queens,S01E16,1,16,S'Ain't Valentine's,valentines,51206
 the-king-of-queens-s05e15-valentines,The King of Queens,S05E15,5,15,Animal Attraction,valentines,51305
-the-mentalist-s04e12-valentines,The Mentalist,S04E12,4,12,My Bloody Valentine,valentines,8959
 the-middle-s01e15-valentines,The Middle,S01E15,1,15,Valentine's Day,valentines,4349
+the-middle-s02e14-valentines,The Middle,S02E14,2,14,Valentine's Day II,valentines,4372
 the-middle-s03e15-valentines,The Middle,S03E15,3,15,Valentine's Day III,valentines,4397
 the-middle-s04e15-valentines,The Middle,S04E15,4,15,Valentine's Day IV,valentines,4421
 the-middle-s06e13-valentines,The Middle,S06E13,6,13,Valentine's Day VI,valentines,128991
@@ -1103,7 +1117,6 @@ the-office-s05e18-valentines,The Office,S05E18,5,18,Blood Drive,valentines,47729
 the-office-s06e16-valentines,The Office,S06E16,6,16,The Manager and the Salesman,valentines,47755
 the-office-s07e16-valentines,The Office,S07E16,7,16,PDA,valentines,47781
 the-office-s09e15-valentines,The Office,S09E15,9,15,Couples Discount,valentines,47830
-the-orville-s01e09-valentines,The Orville,S01E09,1,9,Cupid's Dagger,valentines,1201562
 the-simpsons-s04e15-valentines,The Simpsons,S04E15,4,15,I Love Lisa,valentines,5071
 the-simpsons-s10e14-valentines,The Simpsons,S10E14,10,14,I'm with Cupid,valentines,5214
 the-simpsons-s19e12-valentines,The Simpsons,S19E12,19,12,"Love, Springfieldian Style",valentines,5409
@@ -1111,10 +1124,8 @@ the-simpsons-s22e13-valentines,The Simpsons,S22E13,22,13,The Blue and the Gray,v
 the-simpsons-s23e13-valentines,The Simpsons,S23E13,23,13,The Daughter Also Rises,valentines,5496
 the-simpsons-s25e11-valentines,The Simpsons,S25E11,25,11,Specs and the City,valentines,5538
 the-simpsons-s27e13-valentines,The Simpsons,S27E13,27,13,Love is in the N2-O2-Ar-CO2-Ne-He-CH4,valentines,502651
-the-west-wing-s06e14-valentines,The West Wing,S06E14,6,14,The Wake Up Call,valentines,47405
 two-and-a-half-men-s09e16-valentines,Two and a Half Men,S09E16,9,16,"Sips, Sonnets and Sodomy",valentines,10584
 two-and-a-half-men-s10e16-valentines,Two and a Half Men,S10E16,10,16,"Advantage: Fat, Flying Baby",valentines,10608
-veronica-mars-s03e14-valentines,Veronica Mars,S03E14,3,14,"Mars, Bars",valentines,43302
 will-and-grace-s07e16-valentines,Will & Grace,S07E16,7,16,Dance Cards & Greeting Cards,valentines,50885
 will-and-grace-s10e14-valentines,Will & Grace,S10E14,10,14,Supreme Courtship,valentines,1599400
 workaholics-s03e15-valentines,Workaholics,S03E15,3,15,Webcam Girl,valentines,34393

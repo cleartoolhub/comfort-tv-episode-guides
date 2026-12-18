@@ -1,6 +1,6 @@
 # Comfort TV Curated Skip-List, Holiday Specials & Bottle Episodes Index
 
-Original editorial episode-tagging datasets spanning **204 classic Western sitcoms, animated series, and cozy TV shows**: **715 skip-list warnings** (522 tearjerkers/sad, 146 extreme cringe, 47 clip shows), **1123 seasonal holiday episodes** (Halloween, Thanksgiving, Christmas, Valentine's Day), and **38 classic bottle episodes**.
+Original editorial episode-tagging datasets spanning **204 classic Western sitcoms, animated series, and cozy TV shows**: **849 skip-list warnings** (655 tearjerkers/sad, 147 extreme cringe, 47 clip shows), **1134 seasonal holiday episodes** (Halloween, Thanksgiving, Christmas, Valentine's Day), and **38 classic bottle episodes**.
 
 > **Interactive Random Episode Picker & Live Cable Guide:** Want one-click mood-filtered random episodes ("Skip Sad & Cringe", "Halloween Marathon", "90s Sitcom Cable") with zero spoilers? Use **[ComfortTV Live](https://tv.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/comforttv/)).
 
@@ -12,8 +12,8 @@ To respect copyright and licensing boundaries, this repository publishes **only 
 
 | File | Records | Format | Contents |
 | --- | :---: | :---: | --- |
-| `data/skip-list-episodes.json` / `.csv` | 715 | JSON + CSV | Tearjerker (522), extreme secondhand-cringe (146), and recap/clip-show (47) episode flags with brief spoiler-aware context |
-| `data/holiday-episodes.json` / `.csv` | 1123 | JSON + CSV | Categorized Halloween, Thanksgiving, Christmas, and Valentine's Day specials for seasonal binge planning |
+| `data/skip-list-episodes.json` / `.csv` | 849 | JSON + CSV | Tearjerker (655), extreme secondhand-cringe (147), and recap/clip-show (47) episode flags with brief spoiler-aware context |
+| `data/holiday-episodes.json` / `.csv` | 1134 | JSON + CSV | Categorized Halloween, Thanksgiving, Christmas, and Valentine's Day specials for seasonal binge planning |
 | `data/bottle-episodes.json` / `.csv` | 38 | JSON + CSV | Single-location, dialogue-driven classic bottle episodes (e.g., *Dinner Party*, *Cooperative Calligraphy*, *Fly*) |
 
 ## Benchmark Preview: Iconic Skip-List Entries

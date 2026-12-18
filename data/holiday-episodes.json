@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
   "datasetId": "comfort-tv-holiday-episodes-index",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "license": "CC-BY-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://tv.cleartoolhub.com",
-  "recordCount": 1123,
+  "recordCount": 1134,
   "records": [
     {
       "id": "2-broke-girls-s04e07-christmas",
@@ -61,17 +61,6 @@
       "episodeTitle": "Christmas Attack Zone",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 49239
-    },
-    {
-      "id": "30-rock-s07e08-christmas",
-      "showTitle": "30 Rock",
-      "showSlug": "30-rock",
-      "code": "S07E08",
-      "season": 7,
-      "episodeNumber": 8,
-      "episodeTitle": "My Whole Life Is Thunder",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 49282
     },
     {
       "id": "3rd-rock-from-the-sun-s02e12-christmas",
@@ -371,6 +360,17 @@
       "tvmazeEpisodeId": 3066470
     },
     {
+      "id": "aqua-teen-hunger-force-sp01-christmas",
+      "showTitle": "Aqua Teen Hunger Force",
+      "showSlug": "aqua-teen-hunger-force",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "A PE Christmas",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 35096
+    },
+    {
       "id": "aqua-teen-hunger-force-s01e18-christmas",
       "showTitle": "Aqua Teen Hunger Force",
       "showSlug": "aqua-teen-hunger-force",
@@ -380,17 +380,6 @@
       "episodeTitle": "Cybernetic Ghost of Christmas Past from the Future",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 34984
-    },
-    {
-      "id": "aqua-teen-hunger-force-s03e11-christmas",
-      "showTitle": "Aqua Teen Hunger Force",
-      "showSlug": "aqua-teen-hunger-force",
-      "code": "S03E11",
-      "season": 3,
-      "episodeNumber": 11,
-      "episodeTitle": "T-Shirt of the Living Dead",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 35019
     },
     {
       "id": "arrested-development-s01e07-christmas",
@@ -512,6 +501,28 @@
       "episodeTitle": "Christmas Swim",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 1971184
+    },
+    {
+      "id": "bojack-horseman-sp01-christmas",
+      "showTitle": "BoJack Horseman",
+      "showSlug": "bojack-horseman",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Sabrina's Christmas Wish",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 160740
+    },
+    {
+      "id": "bobs-burgers-sp01-christmas",
+      "showTitle": "Bob's Burgers",
+      "showSlug": "bobs-burgers",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "On the Fort Day of Christmas",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 3841321
     },
     {
       "id": "bobs-burgers-s03e09-christmas",
@@ -965,15 +976,169 @@
       "tvmazeEpisodeId": 78738
     },
     {
-      "id": "derry-girls-s02e06-christmas",
-      "showTitle": "Derry Girls",
-      "showSlug": "derry-girls",
-      "code": "S02E06",
-      "season": 2,
-      "episodeNumber": 6,
-      "episodeTitle": "The President",
+      "id": "doctor-who-sp01-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "The Christmas Invasion",
       "holidayType": "christmas",
-      "tvmazeEpisodeId": 1631064
+      "tvmazeEpisodeId": 13961
+    },
+    {
+      "id": "doctor-who-sp02-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "The Runaway Bride",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 13963
+    },
+    {
+      "id": "doctor-who-sp04-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP04",
+      "season": 0,
+      "episodeNumber": 4,
+      "episodeTitle": "Voyage of the Damned",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 13966
+    },
+    {
+      "id": "doctor-who-sp05-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP05",
+      "season": 0,
+      "episodeNumber": 5,
+      "episodeTitle": "The Next Doctor",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 13969
+    },
+    {
+      "id": "doctor-who-sp08-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP08",
+      "season": 0,
+      "episodeNumber": 8,
+      "episodeTitle": "The End of Time - Part One",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1201842
+    },
+    {
+      "id": "doctor-who-sp10-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP10",
+      "season": 0,
+      "episodeNumber": 10,
+      "episodeTitle": "A Christmas Carol",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 13977
+    },
+    {
+      "id": "doctor-who-sp11-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP11",
+      "season": 0,
+      "episodeNumber": 11,
+      "episodeTitle": "The Doctor, the Widow and the Wardrobe",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 13990
+    },
+    {
+      "id": "doctor-who-sp12-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP12",
+      "season": 0,
+      "episodeNumber": 12,
+      "episodeTitle": "The Snowmen",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 14005
+    },
+    {
+      "id": "doctor-who-sp14-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP14",
+      "season": 0,
+      "episodeNumber": 14,
+      "episodeTitle": "The Time of the Doctor",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 14016
+    },
+    {
+      "id": "doctor-who-sp15-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP15",
+      "season": 0,
+      "episodeNumber": 15,
+      "episodeTitle": "Last Christmas",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 45805
+    },
+    {
+      "id": "doctor-who-sp16-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP16",
+      "season": 0,
+      "episodeNumber": 16,
+      "episodeTitle": "The Husbands of River Song",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 257594
+    },
+    {
+      "id": "doctor-who-sp17-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP17",
+      "season": 0,
+      "episodeNumber": 17,
+      "episodeTitle": "The Return of Doctor Mysterio",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 651436
+    },
+    {
+      "id": "doctor-who-sp18-christmas",
+      "showTitle": "Doctor Who",
+      "showSlug": "doctor-who",
+      "code": "SP18",
+      "season": 0,
+      "episodeNumber": 18,
+      "episodeTitle": "Twice Upon a Time",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1229491
+    },
+    {
+      "id": "downton-abbey-sp01-christmas",
+      "showTitle": "Downton Abbey",
+      "showSlug": "downton-abbey",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Christmas at Downton Abbey",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 623241
+    },
+    {
+      "id": "downton-abbey-sp02-christmas",
+      "showTitle": "Downton Abbey",
+      "showSlug": "downton-abbey",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "A Journey to the Highlands",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 623240
     },
     {
       "id": "eastbound-and-down-s04e07-christmas",
@@ -985,6 +1150,17 @@
       "episodeTitle": "Chapter 28",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 104159
+    },
+    {
+      "id": "eureka-sp01-christmas",
+      "showTitle": "Eureka",
+      "showSlug": "eureka",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Do You See What I See",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 49852
     },
     {
       "id": "eureka-s04e10-christmas",
@@ -1295,6 +1471,17 @@
       "tvmazeEpisodeId": 109005
     },
     {
+      "id": "father-ted-sp01-christmas",
+      "showTitle": "Father Ted",
+      "showSlug": "father-ted",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "A Christmassy Ted",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 219642
+    },
+    {
       "id": "frasier-s01e12-christmas",
       "showTitle": "Frasier",
       "showSlug": "frasier",
@@ -1603,6 +1790,94 @@
       "tvmazeEpisodeId": 1693154
     },
     {
+      "id": "gavin-and-stacey-sp01-christmas",
+      "showTitle": "Gavin & Stacey",
+      "showSlug": "gavin-and-stacey",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Christmas Special",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 183347
+    },
+    {
+      "id": "gavin-and-stacey-sp02-christmas",
+      "showTitle": "Gavin & Stacey",
+      "showSlug": "gavin-and-stacey",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "Christmas Special 2019",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1662189
+    },
+    {
+      "id": "ghosts-uk-sp01-christmas",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts-uk",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "The Ghost of Christmas",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1983826
+    },
+    {
+      "id": "ghosts-uk-sp02-christmas",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts-uk",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "He Came!",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2228596
+    },
+    {
+      "id": "ghosts-sp03-christmas",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts",
+      "code": "SP03",
+      "season": 0,
+      "episodeNumber": 3,
+      "episodeTitle": "Died Hard: A Ghosts Christmas Special - Part One",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 3799834
+    },
+    {
+      "id": "ghosts-uk-sp03-christmas",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts-uk",
+      "code": "SP03",
+      "season": 0,
+      "episodeNumber": 3,
+      "episodeTitle": "It's Behind You",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2443664
+    },
+    {
+      "id": "ghosts-sp04-christmas",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts",
+      "code": "SP04",
+      "season": 0,
+      "episodeNumber": 4,
+      "episodeTitle": "Died Hard: A Ghosts Christmas Special - Part Two",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 3806424
+    },
+    {
+      "id": "ghosts-uk-sp04-christmas",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts-uk",
+      "code": "SP04",
+      "season": 0,
+      "episodeNumber": 4,
+      "episodeTitle": "A Christmas Gift",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2697242
+    },
+    {
       "id": "ghosts-s02e09-christmas",
       "showTitle": "Ghosts",
       "showSlug": "ghosts",
@@ -1689,17 +1964,6 @@
       "episodeTitle": "The Bracebridge Dinner",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 47517
-    },
-    {
-      "id": "gilmore-girls-s05e11-christmas",
-      "showTitle": "Gilmore Girls",
-      "showSlug": "gilmore-girls",
-      "code": "S05E11",
-      "season": 5,
-      "episodeNumber": 11,
-      "episodeTitle": "Women of Questionable Morals",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 47584
     },
     {
       "id": "gilmore-girls-s07e10-christmas",
@@ -2065,6 +2329,39 @@
       "tvmazeEpisodeId": 162805
     },
     {
+      "id": "keeping-up-appearances-sp01-christmas",
+      "showTitle": "Keeping Up Appearances",
+      "showSlug": "keeping-up-appearances",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "The Father Christmas Suit",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 447418
+    },
+    {
+      "id": "keeping-up-appearances-sp03-christmas",
+      "showTitle": "Keeping Up Appearances",
+      "showSlug": "keeping-up-appearances",
+      "code": "SP03",
+      "season": 0,
+      "episodeNumber": 3,
+      "episodeTitle": "1994 Christmas Special",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 447423
+    },
+    {
+      "id": "keeping-up-appearances-sp04-christmas",
+      "showTitle": "Keeping Up Appearances",
+      "showSlug": "keeping-up-appearances",
+      "code": "SP04",
+      "season": 0,
+      "episodeNumber": 4,
+      "episodeTitle": "1995 Christmas Special",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 447425
+    },
+    {
       "id": "king-of-the-hill-s02e11-christmas",
       "showTitle": "King of the Hill",
       "showSlug": "king-of-the-hill",
@@ -2195,6 +2492,17 @@
       "episodeTitle": "The Gift of the Mike Guy",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 1564868
+    },
+    {
+      "id": "letterkenny-sp04-christmas",
+      "showTitle": "Letterkenny",
+      "showSlug": "letterkenny",
+      "code": "SP04",
+      "season": 0,
+      "episodeNumber": 4,
+      "episodeTitle": "The Three Wise Men",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1570135
     },
     {
       "id": "leverage-s03e14-christmas",
@@ -2450,17 +2758,6 @@
       "tvmazeEpisodeId": 402674
     },
     {
-      "id": "modern-family-s08e10-christmas",
-      "showTitle": "Modern Family",
-      "showSlug": "modern-family",
-      "code": "S08E10",
-      "season": 8,
-      "episodeNumber": 10,
-      "episodeTitle": "Ringmaster Keifth",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1010377
-    },
-    {
       "id": "modern-family-s10e10-christmas",
       "showTitle": "Modern Family",
       "showSlug": "modern-family",
@@ -2481,17 +2778,6 @@
       "episodeTitle": "The Last Christmas",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 1751971
-    },
-    {
-      "id": "mom-s06e08-christmas",
-      "showTitle": "Mom",
-      "showSlug": "mom",
-      "code": "S06E08",
-      "season": 6,
-      "episodeNumber": 8,
-      "episodeTitle": "Jell-O Shots and the Truth about Santa",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1545004
     },
     {
       "id": "mom-s06e11-christmas",
@@ -2646,17 +2932,6 @@
       "episodeTitle": "The Tie That Binds",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 993529
-    },
-    {
-      "id": "ncis-s17e10-christmas",
-      "showTitle": "NCIS",
-      "showSlug": "ncis",
-      "code": "S17E10",
-      "season": 17,
-      "episodeNumber": 10,
-      "episodeTitle": "The North Pole",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1761006
     },
     {
       "id": "ncis-s22e09-christmas",
@@ -2833,6 +3108,17 @@
       "episodeTitle": "Doofenclaus and the Curse of the Pirate Santa",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 3843605
+    },
+    {
+      "id": "psych-s02e10-christmas",
+      "showTitle": "Psych",
+      "showSlug": "psych",
+      "code": "S02E10",
+      "season": 2,
+      "episodeNumber": 10,
+      "episodeTitle": "Gus' Dad May Have Killed an Old Guy",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 46560
     },
     {
       "id": "psych-s03e09-christmas",
@@ -3143,6 +3429,17 @@
       "tvmazeEpisodeId": 109267
     },
     {
+      "id": "schitts-creek-sp01-christmas",
+      "showTitle": "Schitt's Creek",
+      "showSlug": "schitts-creek",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Merry Christmas, Johnny Rose",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1576290
+    },
+    {
       "id": "scrubs-s01e11-christmas",
       "showTitle": "Scrubs",
       "showSlug": "scrubs",
@@ -3209,6 +3506,17 @@
       "tvmazeEpisodeId": 48232
     },
     {
+      "id": "shameless-2004-sp01-christmas",
+      "showTitle": "Shameless",
+      "showSlug": "shameless-2004",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Christmas in Chatsworth",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 65929
+    },
+    {
       "id": "single-parents-s01e10-christmas",
       "showTitle": "Single Parents",
       "showSlug": "single-parents",
@@ -3229,6 +3537,17 @@
       "episodeTitle": "Good Holidays to You",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 1751983
+    },
+    {
+      "id": "solar-opposites-sp01-christmas",
+      "showTitle": "Solar Opposites",
+      "showSlug": "solar-opposites",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "A Very Solar Holiday Opposites Special",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2217148
     },
     {
       "id": "south-park-s01e09-christmas",
@@ -3308,28 +3627,6 @@
       "tvmazeEpisodeId": 8043
     },
     {
-      "id": "south-park-s21e03-christmas",
-      "showTitle": "South Park",
-      "showSlug": "south-park",
-      "code": "S21E03",
-      "season": 21,
-      "episodeNumber": 3,
-      "episodeTitle": "Holiday Special",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1299704
-    },
-    {
-      "id": "south-park-s22e03-christmas",
-      "showTitle": "South Park",
-      "showSlug": "south-park",
-      "code": "S22E03",
-      "season": 22,
-      "episodeNumber": 3,
-      "episodeTitle": "The Problem with a Poo",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1536451
-    },
-    {
       "id": "south-park-s23e10-christmas",
       "showTitle": "South Park",
       "showSlug": "south-park",
@@ -3394,6 +3691,17 @@
       "episodeTitle": "An Office and a Gentleman",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 57939
+    },
+    {
+      "id": "spongebob-squarepants-sp01-christmas",
+      "showTitle": "SpongeBob SquarePants",
+      "showSlug": "spongebob-squarepants",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Christmas Who?",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": null
     },
     {
       "id": "spongebob-squarepants-s09e39-christmas",
@@ -3515,17 +3823,6 @@
       "episodeTitle": "A Very Supernatural Christmas",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 1042
-    },
-    {
-      "id": "supernatural-s14e09-christmas",
-      "showTitle": "Supernatural",
-      "showSlug": "supernatural",
-      "code": "S14E09",
-      "season": 14,
-      "episodeNumber": 9,
-      "episodeTitle": "The Spear",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1523876
     },
     {
       "id": "superstore-s02e08-christmas",
@@ -3693,17 +3990,6 @@
       "tvmazeEpisodeId": 50184
     },
     {
-      "id": "the-big-bang-theory-s11e11-christmas",
-      "showTitle": "The Big Bang Theory",
-      "showSlug": "the-big-bang-theory",
-      "code": "S11E11",
-      "season": 11,
-      "episodeNumber": 11,
-      "episodeTitle": "The Celebration Reverberation",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1360390
-    },
-    {
       "id": "the-dick-van-dyke-show-s03e13-christmas",
       "showTitle": "The Dick Van Dyke Show",
       "showSlug": "the-dick-van-dyke-show",
@@ -3856,6 +4142,127 @@
       "episodeTitle": "Have Yourself a Very Little Christmas",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 63974
+    },
+    {
+      "id": "the-great-british-bake-off-sp01-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "2016 Christmas Specials: Episode 1",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1023746
+    },
+    {
+      "id": "the-great-british-bake-off-sp02-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "2016 Christmas Specials: Episode 2",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1024053
+    },
+    {
+      "id": "the-great-british-bake-off-sp03-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP03",
+      "season": 0,
+      "episodeNumber": 3,
+      "episodeTitle": "The Great Christmas Bake Off",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1369957
+    },
+    {
+      "id": "the-great-british-bake-off-sp05-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP05",
+      "season": 0,
+      "episodeNumber": 5,
+      "episodeTitle": "The Great Christmas Bake Off",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1574692
+    },
+    {
+      "id": "the-great-british-bake-off-sp07-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP07",
+      "season": 0,
+      "episodeNumber": 7,
+      "episodeTitle": "The Great Christmas Bake Off",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1775890
+    },
+    {
+      "id": "the-great-british-bake-off-sp09-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP09",
+      "season": 0,
+      "episodeNumber": 9,
+      "episodeTitle": "The Great Christmas Bake Off 2020",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 1986083
+    },
+    {
+      "id": "the-great-british-bake-off-sp11-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP11",
+      "season": 0,
+      "episodeNumber": 11,
+      "episodeTitle": "The Great Christmas Bake Off",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2227892
+    },
+    {
+      "id": "the-great-british-bake-off-sp13-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP13",
+      "season": 0,
+      "episodeNumber": 13,
+      "episodeTitle": "The Great Christmas Bake Off",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2443879
+    },
+    {
+      "id": "the-great-british-bake-off-sp15-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP15",
+      "season": 0,
+      "episodeNumber": 15,
+      "episodeTitle": "The Great Christmas Bake Off",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 2705390
+    },
+    {
+      "id": "the-great-british-bake-off-sp17-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP17",
+      "season": 0,
+      "episodeNumber": 17,
+      "episodeTitle": "The Great Christmas Bake Off 2024",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 3075309
+    },
+    {
+      "id": "the-great-british-bake-off-sp19-christmas",
+      "showTitle": "The Great British Bake Off",
+      "showSlug": "the-great-british-bake-off",
+      "code": "SP19",
+      "season": 0,
+      "episodeNumber": 19,
+      "episodeTitle": "The Great Christmas Bake Off 2025",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 3459262
     },
     {
       "id": "the-great-north-s02e10-christmas",
@@ -4144,17 +4551,6 @@
       "tvmazeEpisodeId": 1352663
     },
     {
-      "id": "the-middle-s09e11-christmas",
-      "showTitle": "The Middle",
-      "showSlug": "the-middle",
-      "code": "S09E11",
-      "season": 9,
-      "episodeNumber": 11,
-      "episodeTitle": "New Year's Revelations",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 1372839
-    },
-    {
       "id": "the-mindy-project-s01e09-christmas",
       "showTitle": "The Mindy Project",
       "showSlug": "the-mindy-project",
@@ -4164,17 +4560,6 @@
       "episodeTitle": "Josh and Mindy's Christmas Party",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 4203
-    },
-    {
-      "id": "the-mindy-project-s01e18-christmas",
-      "showTitle": "The Mindy Project",
-      "showSlug": "the-mindy-project",
-      "code": "S01E18",
-      "season": 1,
-      "episodeNumber": 18,
-      "episodeTitle": "Danny's Friend",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 4212
     },
     {
       "id": "the-mindy-project-s02e11-christmas",
@@ -4208,17 +4593,6 @@
       "episodeTitle": "Christmas Episode",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 103530
-    },
-    {
-      "id": "the-nanny-s03e12-christmas",
-      "showTitle": "The Nanny",
-      "showSlug": "the-nanny",
-      "code": "S03E12",
-      "season": 3,
-      "episodeNumber": 12,
-      "episodeTitle": "The Kibbutz",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 103582
     },
     {
       "id": "the-nanny-s03e14-christmas",
@@ -4595,6 +4969,28 @@
       "tvmazeEpisodeId": 69534
     },
     {
+      "id": "the-vicar-of-dibley-sp02-christmas",
+      "showTitle": "The Vicar of Dibley",
+      "showSlug": "the-vicar-of-dibley",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "The Christmas Lunch Incident",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 139135
+    },
+    {
+      "id": "the-vicar-of-dibley-sp03-christmas",
+      "showTitle": "The Vicar of Dibley",
+      "showSlug": "the-vicar-of-dibley",
+      "code": "SP03",
+      "season": 0,
+      "episodeNumber": 3,
+      "episodeTitle": "Merry Christmas",
+      "holidayType": "christmas",
+      "tvmazeEpisodeId": 139144
+    },
+    {
       "id": "the-vicar-of-dibley-s03e02-christmas",
       "showTitle": "The Vicar of Dibley",
       "showSlug": "the-vicar-of-dibley",
@@ -4758,17 +5154,6 @@
       "episodeTitle": "An Echolls' Family Christmas",
       "holidayType": "christmas",
       "tvmazeEpisodeId": 43254
-    },
-    {
-      "id": "veronica-mars-s02e10-christmas",
-      "showTitle": "Veronica Mars",
-      "showSlug": "veronica-mars",
-      "code": "S02E10",
-      "season": 2,
-      "episodeNumber": 10,
-      "episodeTitle": "One Angry Veronica",
-      "holidayType": "christmas",
-      "tvmazeEpisodeId": 43276
     },
     {
       "id": "we-bare-bears-s02e23-christmas",
@@ -5055,17 +5440,6 @@
       "episodeTitle": "Poltergasm",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 14280
-    },
-    {
-      "id": "american-dad-s18e18-halloween",
-      "showTitle": "American Dad!",
-      "showSlug": "american-dad",
-      "code": "S18E18",
-      "season": 18,
-      "episodeNumber": 18,
-      "episodeTitle": "Please Please Jeff",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 2428945
     },
     {
       "id": "american-dad-s19e15-halloween",
@@ -5585,39 +5959,6 @@
       "tvmazeEpisodeId": 31315
     },
     {
-      "id": "criminal-minds-s06e06-halloween",
-      "showTitle": "Criminal Minds",
-      "showSlug": "criminal-minds",
-      "code": "S06E06",
-      "season": 6,
-      "episodeNumber": 6,
-      "episodeTitle": "Devil's Night",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 4859
-    },
-    {
-      "id": "criminal-minds-s08e05-halloween",
-      "showTitle": "Criminal Minds",
-      "showSlug": "criminal-minds",
-      "code": "S08E05",
-      "season": 8,
-      "episodeNumber": 5,
-      "episodeTitle": "The Good Earth",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 4906
-    },
-    {
-      "id": "criminal-minds-s10e05-halloween",
-      "showTitle": "Criminal Minds",
-      "showSlug": "criminal-minds",
-      "code": "S10E05",
-      "season": 10,
-      "episodeNumber": 5,
-      "episodeTitle": "Boxed In",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 14888
-    },
-    {
       "id": "curb-your-enthusiasm-s02e03-halloween",
       "showTitle": "Curb Your Enthusiasm",
       "showSlug": "curb-your-enthusiasm",
@@ -5627,17 +5968,6 @@
       "episodeTitle": "Trick or Treat",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 51121
-    },
-    {
-      "id": "daria-s03e04-halloween",
-      "showTitle": "Daria",
-      "showSlug": "daria",
-      "code": "S03E04",
-      "season": 3,
-      "episodeNumber": 4,
-      "episodeTitle": "Depth Takes a Holiday",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 199230
     },
     {
       "id": "dawsons-creek-s05e09-halloween",
@@ -5770,17 +6100,6 @@
       "episodeTitle": "Halloween on Spooner Street",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 5706
-    },
-    {
-      "id": "family-guy-s11e02-halloween",
-      "showTitle": "Family Guy",
-      "showSlug": "family-guy",
-      "code": "S11E02",
-      "season": 11,
-      "episodeNumber": 2,
-      "episodeTitle": "Ratings Guy",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 5745
     },
     {
       "id": "family-guy-s20e03-halloween",
@@ -5935,6 +6254,28 @@
       "episodeTitle": "The Honking",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 49317
+    },
+    {
+      "id": "ghosts-sp01-halloween",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Halloween 6: The Mirror - Part One",
+      "holidayType": "halloween",
+      "tvmazeEpisodeId": 3684533
+    },
+    {
+      "id": "ghosts-sp02-halloween",
+      "showTitle": "Ghosts",
+      "showSlug": "ghosts",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "Halloween 6: The Mirror - Part Two",
+      "holidayType": "halloween",
+      "tvmazeEpisodeId": 3684534
     },
     {
       "id": "ghosts-s01e05-halloween",
@@ -6300,6 +6641,17 @@
       "tvmazeEpisodeId": 1540575
     },
     {
+      "id": "letterkenny-sp02-halloween",
+      "showTitle": "Letterkenny",
+      "showSlug": "letterkenny",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "The Haunting of MoDean's II",
+      "holidayType": "halloween",
+      "tvmazeEpisodeId": 1331145
+    },
+    {
       "id": "m-a-s-h-s11e02-halloween",
       "showTitle": "M*A*S*H",
       "showSlug": "m-a-s-h",
@@ -6487,17 +6839,6 @@
       "tvmazeEpisodeId": 2359
     },
     {
-      "id": "ncis-s06e06-halloween",
-      "showTitle": "NCIS",
-      "showSlug": "ncis",
-      "code": "S06E06",
-      "season": 6,
-      "episodeNumber": 6,
-      "episodeTitle": "Murder 2.0",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 2402
-    },
-    {
       "id": "ncis-s07e05-halloween",
       "showTitle": "NCIS",
       "showSlug": "ncis",
@@ -6518,17 +6859,6 @@
       "episodeTitle": "Cracked",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 2451
-    },
-    {
-      "id": "ncis-s12e06-halloween",
-      "showTitle": "NCIS",
-      "showSlug": "ncis",
-      "code": "S12E06",
-      "season": 12,
-      "episodeNumber": 6,
-      "episodeTitle": "Parental Guidance Suggested",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 2547
     },
     {
       "id": "ncis-s16e06-halloween",
@@ -6716,17 +7046,6 @@
       "episodeTitle": "Happy Halloween",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 54808
-    },
-    {
-      "id": "raising-hope-s01e18-halloween",
-      "showTitle": "Raising Hope",
-      "showSlug": "raising-hope",
-      "code": "S01E18",
-      "season": 1,
-      "episodeNumber": 18,
-      "episodeTitle": "Cheaters",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 54821
     },
     {
       "id": "reba-s05e06-halloween",
@@ -6993,17 +7312,6 @@
       "tvmazeEpisodeId": 96440
     },
     {
-      "id": "scrubs-s02e10-halloween",
-      "showTitle": "Scrubs",
-      "showSlug": "scrubs",
-      "code": "S02E10",
-      "season": 2,
-      "episodeNumber": 10,
-      "episodeTitle": "My Monster",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 48315
-    },
-    {
       "id": "single-parents-s01e05-halloween",
       "showTitle": "Single Parents",
       "showSlug": "single-parents",
@@ -7046,6 +7354,28 @@
       "episodeTitle": "Curse of the Green Halloween Witch",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 3387097
+    },
+    {
+      "id": "solar-opposites-sp02-halloween",
+      "showTitle": "Solar Opposites",
+      "showSlug": "solar-opposites",
+      "code": "SP02",
+      "season": 0,
+      "episodeNumber": 2,
+      "episodeTitle": "A Sinister Halloween Scary Opposites Solar Special",
+      "holidayType": "halloween",
+      "tvmazeEpisodeId": 2395565
+    },
+    {
+      "id": "solar-opposites-sp04-halloween",
+      "showTitle": "Solar Opposites",
+      "showSlug": "solar-opposites",
+      "code": "SP04",
+      "season": 0,
+      "episodeNumber": 4,
+      "episodeTitle": "The Solar Opposites Halloween Special 2: The Hunt for Brown October",
+      "holidayType": "halloween",
+      "tvmazeEpisodeId": 2956149
     },
     {
       "id": "south-park-s01e07-halloween",
@@ -7145,17 +7475,6 @@
       "episodeTitle": "Tegridy Farms Halloween Special",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 1707984
-    },
-    {
-      "id": "spin-city-s03e11-halloween",
-      "showTitle": "Spin City",
-      "showSlug": "spin-city",
-      "code": "S03E11",
-      "season": 3,
-      "episodeNumber": 11,
-      "episodeTitle": "Local Hero",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 57863
     },
     {
       "id": "spongebob-squarepants-s01e26-halloween",
@@ -7543,17 +7862,6 @@
       "tvmazeEpisodeId": 4364
     },
     {
-      "id": "the-middle-s02e14-halloween",
-      "showTitle": "The Middle",
-      "showSlug": "the-middle",
-      "code": "S02E14",
-      "season": 2,
-      "episodeNumber": 14,
-      "episodeTitle": "Valentine's Day II",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 4372
-    },
-    {
       "id": "the-middle-s03e07-halloween",
       "showTitle": "The Middle",
       "showSlug": "the-middle",
@@ -7640,17 +7948,6 @@
       "episodeTitle": "Halloween",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 4198
-    },
-    {
-      "id": "the-mindy-project-s06e05-halloween",
-      "showTitle": "The Mindy Project",
-      "showSlug": "the-mindy-project",
-      "code": "S06E05",
-      "season": 6,
-      "episodeNumber": 5,
-      "episodeTitle": "Jeremy & Anna's Meryl Streep Costume Party",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 1312343
     },
     {
       "id": "the-office-s02e05-halloween",
@@ -8148,28 +8445,6 @@
       "tvmazeEpisodeId": 3773293
     },
     {
-      "id": "the-west-wing-s07e15-halloween",
-      "showTitle": "The West Wing",
-      "showSlug": "the-west-wing",
-      "code": "S07E15",
-      "season": 7,
-      "episodeNumber": 15,
-      "episodeTitle": "Welcome to Wherever You Are",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 47428
-    },
-    {
-      "id": "trailer-park-boys-s06e05-halloween",
-      "showTitle": "Trailer Park Boys",
-      "showSlug": "trailer-park-boys",
-      "code": "S06E05",
-      "season": 6,
-      "episodeNumber": 5,
-      "episodeTitle": "Halloween 1977",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 30801
-    },
-    {
       "id": "two-and-a-half-men-s12e01-halloween",
       "showTitle": "Two and a Half Men",
       "showSlug": "two-and-a-half-men",
@@ -8212,17 +8487,6 @@
       "episodeTitle": "Charlie's Halloween Thing 2",
       "holidayType": "halloween",
       "tvmazeEpisodeId": 1536159
-    },
-    {
-      "id": "what-we-do-in-the-shadows-s03e08-halloween",
-      "showTitle": "What We Do in the Shadows",
-      "showSlug": "what-we-do-in-the-shadows",
-      "code": "S03E08",
-      "season": 3,
-      "episodeNumber": 8,
-      "episodeTitle": "The Wellness Center",
-      "holidayType": "halloween",
-      "tvmazeEpisodeId": 2142070
     },
     {
       "id": "will-and-grace-s01e05-halloween",
@@ -8863,17 +9127,6 @@
       "tvmazeEpisodeId": 185256
     },
     {
-      "id": "family-guy-s16e07-thanksgiving",
-      "showTitle": "Family Guy",
-      "showSlug": "family-guy",
-      "code": "S16E07",
-      "season": 16,
-      "episodeNumber": 7,
-      "episodeTitle": "Petey IV",
-      "holidayType": "thanksgiving",
-      "tvmazeEpisodeId": 1333361
-    },
-    {
       "id": "family-guy-s18e08-thanksgiving",
       "showTitle": "Family Guy",
       "showSlug": "family-guy",
@@ -9325,6 +9578,17 @@
       "tvmazeEpisodeId": 162781
     },
     {
+      "id": "king-of-the-hill-s04e07-thanksgiving",
+      "showTitle": "King of the Hill",
+      "showSlug": "king-of-the-hill",
+      "code": "S04E07",
+      "season": 4,
+      "episodeNumber": 7,
+      "episodeTitle": "The Hank's Giving Episode",
+      "holidayType": "thanksgiving",
+      "tvmazeEpisodeId": 8680
+    },
+    {
       "id": "king-of-the-hill-s05e04-thanksgiving",
       "showTitle": "King of the Hill",
       "showSlug": "king-of-the-hill",
@@ -9468,17 +9732,6 @@
       "tvmazeEpisodeId": 32980
     },
     {
-      "id": "mike-and-molly-s02e10-thanksgiving",
-      "showTitle": "Mike & Molly",
-      "showSlug": "mike-and-molly",
-      "code": "S02E10",
-      "season": 2,
-      "episodeNumber": 10,
-      "episodeTitle": "Molly Needs a Number",
-      "holidayType": "thanksgiving",
-      "tvmazeEpisodeId": 32981
-    },
-    {
       "id": "mike-and-molly-s03e07-thanksgiving",
       "showTitle": "Mike & Molly",
       "showSlug": "mike-and-molly",
@@ -9565,17 +9818,6 @@
       "episodeTitle": "Food Fables",
       "holidayType": "thanksgiving",
       "tvmazeEpisodeId": 34775
-    },
-    {
-      "id": "ncis-s10e07-thanksgiving",
-      "showTitle": "NCIS",
-      "showSlug": "ncis",
-      "code": "S10E07",
-      "season": 10,
-      "episodeNumber": 7,
-      "episodeTitle": "Shell Shock (Part II)",
-      "holidayType": "thanksgiving",
-      "tvmazeEpisodeId": 2500
     },
     {
       "id": "ncis-s12e09-thanksgiving",
@@ -9688,17 +9930,6 @@
       "tvmazeEpisodeId": 979325
     },
     {
-      "id": "new-girl-s07e05-thanksgiving",
-      "showTitle": "New Girl",
-      "showSlug": "new-girl",
-      "code": "S07E05",
-      "season": 7,
-      "episodeNumber": 5,
-      "episodeTitle": "Godparents",
-      "holidayType": "thanksgiving",
-      "tvmazeEpisodeId": 1425932
-    },
-    {
       "id": "northern-exposure-s04e08-thanksgiving",
       "showTitle": "Northern Exposure",
       "showSlug": "northern-exposure",
@@ -9708,17 +9939,6 @@
       "episodeTitle": "Thanksgiving",
       "holidayType": "thanksgiving",
       "tvmazeEpisodeId": 45699
-    },
-    {
-      "id": "parks-and-recreation-s03e07-thanksgiving",
-      "showTitle": "Parks and Recreation",
-      "showSlug": "parks-and-recreation",
-      "code": "S03E07",
-      "season": 3,
-      "episodeNumber": 7,
-      "episodeTitle": "Harvest Festival",
-      "holidayType": "thanksgiving",
-      "tvmazeEpisodeId": 12588
     },
     {
       "id": "raising-hope-s01e09-thanksgiving",
@@ -10744,6 +10964,17 @@
       "tvmazeEpisodeId": 31392
     },
     {
+      "id": "big-mouth-sp01-valentines",
+      "showTitle": "Big Mouth",
+      "showSlug": "big-mouth",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Big Mouth Presents \"My Furry Valentine\"",
+      "holidayType": "valentines",
+      "tvmazeEpisodeId": 1600880
+    },
+    {
       "id": "bobs-burgers-s03e13-valentines",
       "showTitle": "Bob's Burgers",
       "showSlug": "bobs-burgers",
@@ -10942,17 +11173,6 @@
       "tvmazeEpisodeId": 31352
     },
     {
-      "id": "criminal-minds-s09e15-valentines",
-      "showTitle": "Criminal Minds",
-      "showSlug": "criminal-minds",
-      "code": "S09E15",
-      "season": 9,
-      "episodeNumber": 15,
-      "episodeTitle": "Mr. & Mrs. Anderson",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 4940
-    },
-    {
       "id": "dawsons-creek-s03e14-valentines",
       "showTitle": "Dawson's Creek",
       "showSlug": "dawsons-creek",
@@ -11129,17 +11349,6 @@
       "tvmazeEpisodeId": 40830
     },
     {
-      "id": "full-house-s07e16-valentines",
-      "showTitle": "Full House",
-      "showSlug": "full-house",
-      "code": "S07E16",
-      "season": 7,
-      "episodeNumber": 16,
-      "episodeTitle": "Joey's Funny Valentine",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 109176
-    },
-    {
       "id": "full-house-s08e17-valentines",
       "showTitle": "Full House",
       "showSlug": "full-house",
@@ -11173,17 +11382,6 @@
       "tvmazeEpisodeId": 53262
     },
     {
-      "id": "greys-anatomy-s06e14-valentines",
-      "showTitle": "Grey's Anatomy",
-      "showSlug": "greys-anatomy",
-      "code": "S06E14",
-      "season": 6,
-      "episodeNumber": 14,
-      "episodeTitle": "Valentine's Day Massacre",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 3191
-    },
-    {
       "id": "greys-anatomy-s08e14-valentines",
       "showTitle": "Grey's Anatomy",
       "showSlug": "greys-anatomy",
@@ -11206,15 +11404,15 @@
       "tvmazeEpisodeId": 54250
     },
     {
-      "id": "hey-arnold-s01e10-valentines",
-      "showTitle": "Hey Arnold!",
-      "showSlug": "hey-arnold",
-      "code": "S01E10",
-      "season": 1,
-      "episodeNumber": 10,
-      "episodeTitle": "Door #16 / Arnold as Cupid",
+      "id": "harley-quinn-sp01-valentines",
+      "showTitle": "Harley Quinn",
+      "showSlug": "harley-quinn",
+      "code": "SP01",
+      "season": 0,
+      "episodeNumber": 1,
+      "episodeTitle": "Harley Quinn: A Very Problematic Valentine's Day Special",
       "holidayType": "valentines",
-      "tvmazeEpisodeId": 382205
+      "tvmazeEpisodeId": 2477979
     },
     {
       "id": "hey-arnold-s01e20-valentines",
@@ -11272,17 +11470,6 @@
       "tvmazeEpisodeId": 12412
     },
     {
-      "id": "how-i-met-your-mother-s06e17-valentines",
-      "showTitle": "How I Met Your Mother",
-      "showSlug": "how-i-met-your-mother",
-      "code": "S06E17",
-      "season": 6,
-      "episodeNumber": 17,
-      "episodeTitle": "Garbage Island",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 12413
-    },
-    {
       "id": "how-i-met-your-mother-s07e16-valentines",
       "showTitle": "How I Met Your Mother",
       "showSlug": "how-i-met-your-mother",
@@ -11292,17 +11479,6 @@
       "episodeTitle": "The Drunk Train",
       "holidayType": "valentines",
       "tvmazeEpisodeId": 12436
-    },
-    {
-      "id": "i-love-lucy-s01e15-valentines",
-      "showTitle": "I Love Lucy",
-      "showSlug": "i-love-lucy",
-      "code": "S01E15",
-      "season": 1,
-      "episodeNumber": 15,
-      "episodeTitle": "Lucy Plays Cupid",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 245479
     },
     {
       "id": "its-always-sunny-in-philadelphia-s12e08-valentines",
@@ -11338,15 +11514,15 @@
       "tvmazeEpisodeId": 1904
     },
     {
-      "id": "last-man-standing-s08e12-valentines",
-      "showTitle": "Last Man Standing",
-      "showSlug": "last-man-standing",
-      "code": "S08E12",
-      "season": 8,
-      "episodeNumber": 12,
-      "episodeTitle": "I'm With Cupid",
+      "id": "letterkenny-sp05-valentines",
+      "showTitle": "Letterkenny",
+      "showSlug": "letterkenny",
+      "code": "SP05",
+      "season": 0,
+      "episodeNumber": 5,
+      "episodeTitle": "Valentimes Day",
       "holidayType": "valentines",
-      "tvmazeEpisodeId": 1789026
+      "tvmazeEpisodeId": 1601157
     },
     {
       "id": "life-in-pieces-s01e16-valentines",
@@ -11701,6 +11877,17 @@
       "tvmazeEpisodeId": 1794203
     },
     {
+      "id": "solar-opposites-sp03-valentines",
+      "showTitle": "Solar Opposites",
+      "showSlug": "solar-opposites",
+      "code": "SP03",
+      "season": 0,
+      "episodeNumber": 3,
+      "episodeTitle": "An Earth Shatteringly Romantic Solar Valentine's Day Opposites Special",
+      "holidayType": "valentines",
+      "tvmazeEpisodeId": 2625102
+    },
+    {
       "id": "south-park-s26e01-valentines",
       "showTitle": "South Park",
       "showSlug": "south-park",
@@ -11734,17 +11921,6 @@
       "tvmazeEpisodeId": 62926
     },
     {
-      "id": "star-trek-lower-decks-s01e05-valentines",
-      "showTitle": "Star Trek: Lower Decks",
-      "showSlug": "star-trek-lower-decks",
-      "code": "S01E05",
-      "season": 1,
-      "episodeNumber": 5,
-      "episodeTitle": "Cupid's Errant Arrow",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 1907770
-    },
-    {
       "id": "step-by-step-s02e17-valentines",
       "showTitle": "Step by Step",
       "showSlug": "step-by-step",
@@ -11776,28 +11952,6 @@
       "episodeTitle": "Blowtox and Burlap",
       "holidayType": "valentines",
       "tvmazeEpisodeId": 72782
-    },
-    {
-      "id": "supernatural-s05e14-valentines",
-      "showTitle": "Supernatural",
-      "showSlug": "supernatural",
-      "code": "S05E14",
-      "season": 5,
-      "episodeNumber": 14,
-      "episodeTitle": "My Bloody Valentine",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 1086
-    },
-    {
-      "id": "supernatural-s11e13-valentines",
-      "showTitle": "Supernatural",
-      "showSlug": "supernatural",
-      "code": "S11E13",
-      "season": 11,
-      "episodeNumber": 13,
-      "episodeTitle": "Love Hurts",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 578913
     },
     {
       "id": "superstore-s02e13-valentines",
@@ -11976,17 +12130,6 @@
       "tvmazeEpisodeId": 51305
     },
     {
-      "id": "the-mentalist-s04e12-valentines",
-      "showTitle": "The Mentalist",
-      "showSlug": "the-mentalist",
-      "code": "S04E12",
-      "season": 4,
-      "episodeNumber": 12,
-      "episodeTitle": "My Bloody Valentine",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 8959
-    },
-    {
       "id": "the-middle-s01e15-valentines",
       "showTitle": "The Middle",
       "showSlug": "the-middle",
@@ -11996,6 +12139,17 @@
       "episodeTitle": "Valentine's Day",
       "holidayType": "valentines",
       "tvmazeEpisodeId": 4349
+    },
+    {
+      "id": "the-middle-s02e14-valentines",
+      "showTitle": "The Middle",
+      "showSlug": "the-middle",
+      "code": "S02E14",
+      "season": 2,
+      "episodeNumber": 14,
+      "episodeTitle": "Valentine's Day II",
+      "holidayType": "valentines",
+      "tvmazeEpisodeId": 4372
     },
     {
       "id": "the-middle-s03e15-valentines",
@@ -12152,17 +12306,6 @@
       "tvmazeEpisodeId": 47830
     },
     {
-      "id": "the-orville-s01e09-valentines",
-      "showTitle": "The Orville",
-      "showSlug": "the-orville",
-      "code": "S01E09",
-      "season": 1,
-      "episodeNumber": 9,
-      "episodeTitle": "Cupid's Dagger",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 1201562
-    },
-    {
       "id": "the-simpsons-s04e15-valentines",
       "showTitle": "The Simpsons",
       "showSlug": "the-simpsons",
@@ -12240,17 +12383,6 @@
       "tvmazeEpisodeId": 502651
     },
     {
-      "id": "the-west-wing-s06e14-valentines",
-      "showTitle": "The West Wing",
-      "showSlug": "the-west-wing",
-      "code": "S06E14",
-      "season": 6,
-      "episodeNumber": 14,
-      "episodeTitle": "The Wake Up Call",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 47405
-    },
-    {
       "id": "two-and-a-half-men-s09e16-valentines",
       "showTitle": "Two and a Half Men",
       "showSlug": "two-and-a-half-men",
@@ -12271,17 +12403,6 @@
       "episodeTitle": "Advantage: Fat, Flying Baby",
       "holidayType": "valentines",
       "tvmazeEpisodeId": 10608
-    },
-    {
-      "id": "veronica-mars-s03e14-valentines",
-      "showTitle": "Veronica Mars",
-      "showSlug": "veronica-mars",
-      "code": "S03E14",
-      "season": 3,
-      "episodeNumber": 14,
-      "episodeTitle": "Mars, Bars",
-      "holidayType": "valentines",
-      "tvmazeEpisodeId": 43302
     },
     {
       "id": "will-and-grace-s07e16-valentines",
