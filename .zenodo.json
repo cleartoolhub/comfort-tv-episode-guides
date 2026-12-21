@@ -1,0 +1,40 @@
+{
+  "title": "Comfort TV Curated Skip-List, Holiday Specials & Bottle Episodes Index",
+  "upload_type": "dataset",
+  "description": "Curated comfort TV episode tags across 204 shows: 849 tearjerker/cringe/clip-show skip-list warnings, 1,134 holiday specials, and 38 bottle episodes (JSON + CSV, zero scraped summaries).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "television",
+    "sitcoms",
+    "episode-guide",
+    "holiday-episodes",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://tv.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
